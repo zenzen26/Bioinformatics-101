@@ -2,7 +2,8 @@ import ChapterLayout from "../../components/layout/ChapterLayout";
 import GlossaryTerm from "../../components/glossary/GlossaryTerm";
 import MiniCheck from "../../components/quiz/MiniCheck";
 import Callout from "../../components/common/Callout";
-import ChemFormula from "../../components/common/ChemFormula";
+import ConfusionNote from "../../components/common/ConfusionNote";
+import Chem from "../../components/common/Chem";
 import FlashcardDeck from "../../components/flashcards/FlashcardDeck";
 import QuizSection from "../../components/quiz/QuizSection";
 import ResourceList from "../../components/common/ResourceList";
@@ -10,13 +11,13 @@ import { AtomDiagram, MoleculeDiagram, CompoundDiagram } from "../../components/
 import flashcardData from "../../data/flashcards/0-0-absolute-basics.json";
 import quizData from "../../data/quizzes/0-0-absolute-basics.json";
 
-const glucose = [
-  { type: "text", text: "C" },
-  { type: "sub", text: "6" },
-  { type: "text", text: "H" },
-  { type: "sub", text: "12" },
-  { type: "text", text: "O" },
-  { type: "sub", text: "6" },
+export const sections = [
+  { id: "0-0-0-atom-molecule-compound", label: "0.0.0 Atom vs. molecule vs. compound" },
+  { id: "0-0-1-periodic-table-corner", label: "0.0.1 The periodic table corner" },
+  { id: "0-0-1a-reading-notation", label: "0.0.1a Reading atomic notation" },
+  { id: "0-0-2-formulas", label: "0.0.2 Reading chemical formulas" },
+  { id: "0-0-3-equations", label: "0.0.3 Equations & balancing" },
+  { id: "0-0-4-skeletal", label: "0.0.4 Skeletal structure notation" },
 ];
 
 const resources = [
@@ -54,7 +55,7 @@ const resources = [
 
 export default function Chapter0_0() {
   return (
-    <ChapterLayout chapterId="0-0-absolute-basics">
+    <ChapterLayout chapterId="0-0-absolute-basics" sections={sections}>
       <p className="font-body text-xs font-semibold uppercase tracking-wide text-teal-700">
         Unit 0 — Chemistry Foundations · 0.0
       </p>
@@ -62,14 +63,13 @@ export default function Chapter0_0() {
         Absolute basics: periodic table, formulas &amp; chemical sentences
       </h1>
       <p className="mt-4 font-body text-sm leading-relaxed text-ink-700 sm:text-base">
-        Start here if terms like "periodic table," reading{" "}
-        <ChemFormula parts={[{ type: "text", text: "H" }, { type: "sub", text: "2" }, { type: "text", text: "O" }]} />
-        , or balancing an equation feel unfamiliar. That's normal for a computer science
-        background — the rest of the roadmap builds directly on this chapter.
+        Start here if terms like "periodic table," reading <Chem>H2O</Chem>, or balancing an
+        equation feel unfamiliar. That's normal for a computer science background — the rest of
+        the roadmap builds directly on this chapter.
       </p>
 
       {/* 0.0.0 */}
-      <h2 className="mt-10 font-heading text-xl font-bold text-ink-900 sm:text-2xl">
+      <h2 id="0-0-0-atom-molecule-compound" className="mt-10 scroll-mt-24 font-heading text-xl font-bold text-ink-900 sm:text-2xl">
         0.0.0 — Atom vs. molecule vs. compound
       </h2>
       <p className="mt-3 font-body text-sm leading-relaxed text-ink-700 sm:text-base">
@@ -83,15 +83,15 @@ export default function Chapter0_0() {
         </li>
         <li>
           <GlossaryTerm id="molecule">Molecule</GlossaryTerm> — two or more atoms bonded together,
-          acting as one unit. Can be the same element (O2, two oxygen atoms bonded) or different
-          elements.
+          acting as one unit. Can be the same element (<Chem>O2</Chem>, two oxygen atoms bonded)
+          or different elements.
         </li>
         <li>
           <GlossaryTerm id="compound">Compound</GlossaryTerm> — a molecule (or, for ionic
           substances, a repeating structure — see 0.0.2) made of two or more{" "}
           <em>different</em> elements in a fixed ratio. Every compound is a molecule, but not
-          every molecule is a compound: O2 is a molecule but not a compound (only one element);
-          H2O is both (two different elements bonded).
+          every molecule is a compound: <Chem>O2</Chem> is a molecule but not a compound (only one
+          element); <Chem>H2O</Chem> is both (two different elements bonded).
         </li>
       </ul>
       <p className="mt-3 font-body text-sm leading-relaxed text-ink-700 sm:text-base">
@@ -107,12 +107,12 @@ export default function Chapter0_0() {
       </div>
 
       <MiniCheck
-        question="Is O2 (two oxygen atoms bonded together) a compound? Why or why not?"
-        answer="No. O2 is a molecule, but not a compound, because a compound requires two or more different elements. O2 is only one element (oxygen), just two atoms of it bonded together."
+        question={<>Is <Chem>O2</Chem> (two oxygen atoms bonded together) a compound? Why or why not?</>}
+        answer={<>No. <Chem>O2</Chem> is a molecule, but not a compound, because a compound requires two or more different elements. <Chem>O2</Chem> is only one element (oxygen), just two atoms of it bonded together.</>}
       />
 
       {/* 0.0.1 */}
-      <h2 className="mt-10 font-heading text-xl font-bold text-ink-900 sm:text-2xl">
+      <h2 id="0-0-1-periodic-table-corner" className="mt-10 scroll-mt-24 font-heading text-xl font-bold text-ink-900 sm:text-2xl">
         0.0.1 — The periodic table, but only the biology-relevant corner
       </h2>
       <p className="mt-3 font-body text-sm leading-relaxed text-ink-700 sm:text-base">
@@ -168,9 +168,11 @@ export default function Chapter0_0() {
 
       <p className="font-body text-sm leading-relaxed text-ink-700 sm:text-base">
         A handful of other elements matter as <GlossaryTerm id="ion">ions</GlossaryTerm> — atoms
-        that lost or gained electrons and carry a charge. Losing electrons gives a positive{" "}
-        <GlossaryTerm id="cation">cation</GlossaryTerm> (Na+, K+, Ca2+); gaining electrons gives a
-        negative <GlossaryTerm id="anion">anion</GlossaryTerm> (Cl-).
+        that lost or gained electrons and carry a charge, written as a true superscript in the
+        top-right position (see 0.0.1a below). Losing electrons gives a positive{" "}
+        <GlossaryTerm id="cation">cation</GlossaryTerm> (Na<sup>+</sup>, K<sup>+</sup>,
+        Ca<sup>2+</sup>); gaining electrons gives a negative{" "}
+        <GlossaryTerm id="anion">anion</GlossaryTerm> (Cl<sup>−</sup>).
       </p>
       <ul className="mt-3 flex flex-col gap-1.5 font-body text-sm leading-relaxed text-ink-700 sm:text-base">
         <li>Sodium (Na, 11), potassium (K, 19), calcium (Ca, 20) — nerve signaling, muscle contraction</li>
@@ -178,10 +180,6 @@ export default function Chapter0_0() {
         <li>Magnesium (Mg, 12) — ATP stabilization, enzyme cofactor</li>
         <li>Iron (Fe, 26) — oxygen transport in hemoglobin</li>
       </ul>
-      <p className="mt-3 font-body text-sm leading-relaxed text-ink-700 sm:text-base">
-        An ion's charge (+ or −) is different from the atom-count subscript in 0.0.2 — both are
-        small numbers stuck to a symbol, but they mean different things.
-      </p>
 
       <Callout title="Why carbon specifically?">
         Carbon (atomic number 6) forms four stable bonds at once and links to itself in long
@@ -194,8 +192,133 @@ export default function Chapter0_0() {
         answer="Its number of protons — which uniquely identifies which element it is. Two atoms with the same atomic number are always the same element, even if their neutron counts (isotopes) differ."
       />
 
+      {/* 0.0.1a — reading notation */}
+      <h2 id="0-0-1a-reading-notation" className="mt-10 scroll-mt-24 font-heading text-xl font-bold text-ink-900 sm:text-2xl">
+        0.0.1a — Reading atomic notation: what each position means
+      </h2>
+      <p className="mt-3 font-body text-sm leading-relaxed text-ink-700 sm:text-base">
+        Chemists sometimes write up to four numbers around an element symbol, arranged in
+        corners. Each corner has a fixed, unrelated meaning:
+      </p>
+
+      <div className="paper-shadow my-6 flex flex-col items-center gap-4 rounded-sm border border-paper-line bg-paper-50 p-6 sm:flex-row sm:justify-center sm:gap-10">
+        <svg viewBox="0 0 220 160" width="220" height="160" role="img" aria-label="Diagram showing mass number top-left, charge top-right, atomic number bottom-left, around a carbon symbol">
+          <text x="110" y="85" textAnchor="middle" fontSize="46" fontFamily="'JetBrains Mono', monospace" fontWeight="700" fill="#27303a">C</text>
+
+          <text x="70" y="45" textAnchor="middle" fontSize="20" fontFamily="'JetBrains Mono', monospace" fontWeight="700" fill="#0f766e">12</text>
+          <text x="70" y="25" textAnchor="middle" fontSize="10" fontFamily="Inter, sans-serif" fill="#5b6672">mass number</text>
+
+          <text x="150" y="45" textAnchor="middle" fontSize="20" fontFamily="'JetBrains Mono', monospace" fontWeight="700" fill="#d97706">4+</text>
+          <text x="150" y="25" textAnchor="middle" fontSize="10" fontFamily="Inter, sans-serif" fill="#5b6672">charge (ions only)</text>
+
+          <text x="70" y="130" textAnchor="middle" fontSize="20" fontFamily="'JetBrains Mono', monospace" fontWeight="700" fill="#be123c">6</text>
+          <text x="70" y="148" textAnchor="middle" fontSize="10" fontFamily="Inter, sans-serif" fill="#5b6672">atomic number</text>
+
+          <text x="150" y="130" textAnchor="middle" fontSize="10" fontFamily="Inter, sans-serif" fill="#5b6672" opacity="0.6">(unused)</text>
+        </svg>
+        <ul className="flex flex-col gap-1.5 font-body text-sm text-ink-700">
+          <li><strong className="text-teal-700">Top-left</strong> — mass number (protons + neutrons)</li>
+          <li><strong className="text-amber-600">Top-right</strong> — charge, only written for ions</li>
+          <li><strong className="text-incorrect-700">Bottom-left</strong> — atomic number (protons only)</li>
+          <li><strong>Bottom-right</strong> — not standard notation; usually unused</li>
+        </ul>
+      </div>
+
+      <p className="font-body text-sm leading-relaxed text-ink-700 sm:text-base">
+        This four-corner layout is completely separate from formula notation (0.0.2). A number
+        written <em>in front of</em> a symbol (coefficient) or <em>after</em> a symbol as a small
+        subscript (atom count in a formula) is neither a mass number, a charge, nor an atomic
+        number — it's a count of atoms or molecules, and carbon's atomic number stays 6 no matter
+        what.
+      </p>
+
+      <ConfusionNote title={<><Chem>2C</Chem>, <Chem>C2</Chem>, and He are three unrelated things</>}>
+        <p>
+          It's easy to see a "2" near a "C" and think of helium (He, atomic number 2). They are
+          not connected — a coefficient or subscript is never an atomic number.
+        </p>
+      </ConfusionNote>
+
+      <div className="paper-shadow my-6 overflow-x-auto rounded-sm border border-paper-line bg-paper-50">
+        <table className="w-full min-w-[520px] border-collapse text-left font-body text-sm">
+          <thead>
+            <tr className="border-b border-paper-line text-xs uppercase tracking-wide text-sub-500">
+              <th className="p-3 font-semibold">Notation</th>
+              <th className="p-3 font-semibold">Meaning</th>
+              <th className="p-3 font-semibold">Atomic number involved?</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr className="border-b border-paper-line">
+              <td className="p-3 font-mono">C</td>
+              <td className="p-3 text-ink-700">One carbon atom</td>
+              <td className="p-3 text-ink-700">6 (carbon, always)</td>
+            </tr>
+            <tr className="border-b border-paper-line">
+              <td className="p-3 font-mono text-base">
+                2C
+                <span className="ml-2 align-middle font-body text-[0.65rem] font-semibold uppercase tracking-wide text-teal-700">
+                  coefficient
+                </span>
+              </td>
+              <td className="p-3 text-ink-700">2 — normal size, in front — two separate carbon atoms</td>
+              <td className="p-3 text-ink-700">Each is still 6 (still carbon)</td>
+            </tr>
+            <tr className="border-b border-paper-line">
+              <td className="p-3 font-mono text-base">
+                C<sub>2</sub>
+                <span className="ml-2 align-middle font-body text-[0.65rem] font-semibold uppercase tracking-wide text-incorrect-700">
+                  subscript
+                </span>
+              </td>
+              <td className="p-3 text-ink-700">
+                2 — small, after the symbol — one molecule of 2 bonded carbon atoms (rare,
+                unstable species)
+              </td>
+              <td className="p-3 text-ink-700">Each atom is still 6</td>
+            </tr>
+            <tr className="border-b border-paper-line">
+              <td className="p-3 font-mono">He</td>
+              <td className="p-3 text-ink-700">One helium atom — a completely different element</td>
+              <td className="p-3 text-ink-700">2 (helium, always) — unrelated to any "2" above</td>
+            </tr>
+            <tr className="border-b border-paper-line">
+              <td className="p-3 font-mono text-base">
+                <sup className="mr-0.5 text-xs">12</sup>C
+                <span className="ml-2 align-middle font-body text-[0.65rem] font-semibold uppercase tracking-wide text-teal-700">
+                  top-left
+                </span>
+              </td>
+              <td className="p-3 text-ink-700">Carbon-12 — an isotope with mass number 12</td>
+              <td className="p-3 text-ink-700">Still 6 (mass number ≠ atomic number)</td>
+            </tr>
+            <tr>
+              <td className="p-3 font-mono text-base">
+                <sub>8</sub>C
+                <span className="ml-2 align-middle font-body text-[0.65rem] font-semibold uppercase tracking-wide text-incorrect-700">
+                  bottom-left
+                </span>
+              </td>
+              <td className="p-3 text-ink-700">
+                Impossible: written in the bottom-left (atomic number) position, this claims
+                carbon has atomic number 8 — but atomic number 8 is oxygen's identity, not
+                carbon's. Carbon is always <sub>6</sub>C.
+              </td>
+              <td className="p-3 text-ink-700 italic">
+                N/A — this notation could never be correct for carbon
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <p className="border-t border-paper-line p-3 font-body text-xs text-sub-500">
+          Disclaimer: some rows above (like <Chem>C2</Chem>) describe real but unstable/rare
+          species included only to contrast subscript vs. coefficient — not something you'll
+          encounter often.
+        </p>
+      </div>
+
       {/* 0.0.2 */}
-      <h2 className="mt-10 font-heading text-xl font-bold text-ink-900 sm:text-2xl">
+      <h2 id="0-0-2-formulas" className="mt-10 scroll-mt-24 font-heading text-xl font-bold text-ink-900 sm:text-2xl">
         0.0.2 — Reading chemical formulas
       </h2>
       <p className="mt-3 font-body text-sm leading-relaxed text-ink-700 sm:text-base">
@@ -217,39 +340,46 @@ export default function Chapter0_0() {
 
       <ul className="mt-4 flex flex-col gap-1.5 font-body text-sm leading-relaxed text-ink-700 sm:text-base">
         <li>
-          <ChemFormula parts={[{ type: "text", text: "H" }, { type: "sub", text: "2" }, { type: "text", text: "O" }]} />{" "}
-          — 2 hydrogen + 1 oxygen (no subscript on O = 1) = water
+          <Chem>H2O</Chem> — 2 hydrogen + 1 oxygen (no subscript on O = 1) = water
         </li>
         <li>
-          <ChemFormula parts={glucose} /> — 6 carbon + 12 hydrogen + 6 oxygen = glucose, 24 atoms
-          total (returns in 0.0.3)
+          <Chem>C6H12O6</Chem> — 6 carbon + 12 hydrogen + 6 oxygen = glucose, 24 atoms total
+          (returns in 0.0.3)
         </li>
         <li>
-          <ChemFormula parts={[{ type: "text", text: "CO" }, { type: "sub", text: "2" }]} /> — 1
-          carbon + 2 oxygen = carbon dioxide
+          <Chem>CO2</Chem> — 1 carbon + 2 oxygen = carbon dioxide
         </li>
         <li>
-          <ChemFormula parts={[{ type: "sub", text: "2" }, { type: "text", text: "H" }, { type: "sub", text: "2" }, { type: "text", text: "O" }]} />
-          {" "}("2H2O") — coefficient 2: 2 whole water molecules = 4 hydrogen + 2 oxygen, 6 atoms
-          total. Contrast a hypothetical single molecule "H4O2" — same atom count, different
-          chemical claim. Coefficient and subscript are not interchangeable.
+          <Chem>2H2O</Chem> — coefficient 2: 2 whole water molecules = 4 hydrogen + 2 oxygen, 6
+          atoms total. Contrast a hypothetical single molecule <Chem>H4O2</Chem> — same atom
+          count, different chemical claim. Coefficient and subscript are not interchangeable.
         </li>
       </ul>
 
+      <ConfusionNote title="If a coefficient is a normal number, why does 2H2O look like it has two subscripts?">
+        <p>
+          It doesn't — they're two different numbers doing two different jobs that happen to sit
+          close together. In <Chem>2H2O</Chem>, the first <strong>2</strong> is the coefficient
+          (normal size, in front of the whole formula), and the second <strong>2</strong> is a
+          subscript (small, attached only to H). If both render the same size, that's a display
+          bug — the subscript should always look visually smaller than the coefficient.
+        </p>
+      </ConfusionNote>
+
       <Callout title="NaCl isn't quite a molecule">
-        NaCl is an <GlossaryTerm id="ionic-compound">ionic compound</GlossaryTerm>: Na+ and Cl−
-        ions in a repeating crystal lattice, not a discrete two-atom unit like H2O. Technically a{" "}
-        <GlossaryTerm id="formula-unit">formula unit</GlossaryTerm> — the simplest whole-number
-        ion ratio. Not every formula is a molecule.
+        NaCl is an <GlossaryTerm id="ionic-compound">ionic compound</GlossaryTerm>: Na<sup>+</sup>{" "}
+        and Cl<sup>−</sup> ions in a repeating crystal lattice, not a discrete two-atom unit like
+        H2O. Technically a <GlossaryTerm id="formula-unit">formula unit</GlossaryTerm> — the
+        simplest whole-number ion ratio. Not every formula is a molecule.
       </Callout>
 
       <MiniCheck
-        question="How many total atoms are in 3H2O?"
-        answer="9. The coefficient 3 multiplies the entire molecule: 3 x (2 H + 1 O) = 6 hydrogen + 3 oxygen = 9 atoms total."
+        question={<>How many total atoms are in <Chem>3H2O</Chem>?</>}
+        answer={<>9. The coefficient 3 multiplies the entire molecule: 3 × (2 H + 1 O) = 6 hydrogen + 3 oxygen = 9 atoms total.</>}
       />
 
       {/* 0.0.3 */}
-      <h2 className="mt-10 font-heading text-xl font-bold text-ink-900 sm:text-2xl">
+      <h2 id="0-0-3-equations" className="mt-10 scroll-mt-24 font-heading text-xl font-bold text-ink-900 sm:text-2xl">
         0.0.3 — Reading and balancing simple equations
       </h2>
       <ul className="mt-3 flex flex-col gap-2 font-body text-sm leading-relaxed text-ink-700 sm:text-base">
@@ -274,18 +404,19 @@ export default function Chapter0_0() {
         <p className="font-body text-xs font-semibold uppercase tracking-wide text-teal-700">
           Worked example — methane combustion
         </p>
-        <p className="mt-2 font-mono text-sm text-ink-900">
-          CH<sub>4</sub> + 2O<sub>2</sub> → CO<sub>2</sub> + 2H<sub>2</sub>O
+        <p className="mt-2 text-sm text-ink-900">
+          <Chem>CH4 + 2O2 -&gt; CO2 + 2H2O</Chem>
         </p>
         <ol className="mt-3 flex list-decimal flex-col gap-1.5 pl-5 font-body text-sm leading-relaxed text-ink-700">
           <li>Carbon: 1 on each side already. Leave it.</li>
           <li>
-            Hydrogen: 4 on the left (in CH4), but water only carries 2 H per molecule — so put a
-            coefficient of 2 in front of H2O to get 4 H on the right too.
+            Hydrogen: 4 on the left (in <Chem>CH4</Chem>), but water only carries 2 H per molecule
+            — so put a coefficient of 2 in front of <Chem>H2O</Chem> to get 4 H on the right too.
           </li>
           <li>
-            Oxygen last, since it appears in two places: the right side now has 2 O (from CO2) +
-            2 O (from 2H2O) = 4 O, so the left needs a coefficient of 2 in front of O2.
+            Oxygen last, since it appears in two places: the right side now has 2 O (from{" "}
+            <Chem>CO2</Chem>) + 2 O (from <Chem>2H2O</Chem>) = 4 O, so the left needs a
+            coefficient of 2 in front of <Chem>O2</Chem>.
           </li>
           <li>Check: both sides now have 1 C, 4 H, 4 O. Balanced.</li>
         </ol>
@@ -295,15 +426,16 @@ export default function Chapter0_0() {
         <p className="font-body text-xs font-semibold uppercase tracking-wide text-teal-700">
           Worked example — photosynthesis
         </p>
-        <p className="mt-2 font-mono text-sm text-ink-900">
-          6CO<sub>2</sub> + 6H<sub>2</sub>O + light energy → C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> + 6O<sub>2</sub>
+        <p className="mt-2 text-sm text-ink-900">
+          <Chem>6CO2 + 6H2O -&gt; C6H12O6 + 6O2</Chem> <span className="font-body text-xs text-sub-500">(+ light energy)</span>
         </p>
         <ol className="mt-3 flex list-decimal flex-col gap-1.5 pl-5 font-body text-sm leading-relaxed text-ink-700">
-          <li>Carbon: the sugar has 6 C, so 6CO2 is needed on the left.</li>
-          <li>Hydrogen: the sugar has 12 H, and each H2O supplies 2 H, so 6H2O is needed.</li>
+          <li>Carbon: the sugar has 6 C, so <Chem>6CO2</Chem> is needed on the left.</li>
+          <li>Hydrogen: the sugar has 12 H, and each H2O supplies 2 H, so <Chem>6H2O</Chem> is needed.</li>
           <li>
-            Oxygen last: the left now totals 18 O (12 from 6CO2 + 6 from 6H2O). The sugar accounts
-            for 6 O, leaving 12 O still to place — that's 6O2.
+            Oxygen last: the left now totals 18 O (12 from <Chem>6CO2</Chem> + 6 from{" "}
+            <Chem>6H2O</Chem>). The sugar accounts for 6 O, leaving 12 O still to place — that's{" "}
+            <Chem>6O2</Chem>.
           </li>
           <li>Check: both sides have 6 C, 12 H, 18 O. Balanced.</li>
         </ol>
@@ -325,7 +457,7 @@ export default function Chapter0_0() {
       />
 
       {/* 0.0.4 */}
-      <h2 className="mt-10 font-heading text-xl font-bold text-ink-900 sm:text-2xl">
+      <h2 id="0-0-4-skeletal" className="mt-10 scroll-mt-24 font-heading text-xl font-bold text-ink-900 sm:text-2xl">
         0.0.4 — Skeletal (line-angle) structure notation
       </h2>
       <p className="mt-3 font-body text-sm leading-relaxed text-ink-700 sm:text-base">
@@ -369,13 +501,13 @@ export default function Chapter0_0() {
           <li>
             <GlossaryTerm id="cyclohexane">Cyclohexane</GlossaryTerm> — a hexagon of all single
             bonds. Every vertex has 2 ring bonds drawn, so each carbon gets 2 implied hydrogens:
-            6 C + 12 H = <ChemFormula parts={[{ type: "text", text: "C" }, { type: "sub", text: "6" }, { type: "text", text: "H" }, { type: "sub", text: "12" }]} />.
+            6 C + 12 H = <Chem>C6H12</Chem>.
           </li>
           <li>
             <GlossaryTerm id="benzene">Benzene</GlossaryTerm> — the same hexagon, but with
             alternating double bonds (an <GlossaryTerm id="aromatic-ring">aromatic ring</GlossaryTerm>).
             Every carbon now has 3 bonds used within the ring, leaving only 1 implied hydrogen: 6
-            C + 6 H = <ChemFormula parts={[{ type: "text", text: "C" }, { type: "sub", text: "6" }, { type: "text", text: "H" }, { type: "sub", text: "6" }]} />.
+            C + 6 H = <Chem>C6H6</Chem>.
           </li>
         </ul>
         <p className="mt-2 font-body text-sm leading-relaxed text-ink-700">

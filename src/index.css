@@ -55,6 +55,8 @@
   --color-correct-100: #d1fae5;
   --color-incorrect-500: #f43f5e;
   --color-incorrect-100: #ffe4e6;
+  --color-incorrect-300: #fda4af;
+  --color-incorrect-700: #9f1239;
 
   /* Notebook paper surfaces */
   --color-paper-50: #fdfcf9;
