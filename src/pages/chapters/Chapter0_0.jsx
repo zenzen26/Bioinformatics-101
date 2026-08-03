@@ -356,13 +356,20 @@ export default function Chapter0_0() {
         </li>
       </ul>
 
-      <ConfusionNote title="If a coefficient is a normal number, why does 2H2O look like it has two subscripts?">
-        <p>
-          It doesn't — they're two different numbers doing two different jobs that happen to sit
-          close together. In <Chem>2H2O</Chem>, the first <strong>2</strong> is the coefficient
-          (normal size, in front of the whole formula), and the second <strong>2</strong> is a
-          subscript (small, attached only to H). If both render the same size, that's a display
-          bug — the subscript should always look visually smaller than the coefficient.
+      <ConfusionNote title={<>An atomic number and an atom count are not the same "6"</>}>
+        <ul className="flex flex-col gap-1">
+          <li>
+            <strong>Atomic number</strong> = proton number. Fixed per atom. Carbon is always 6.
+          </li>
+          <li>
+            <strong>Atomic number ≠ number of atoms.</strong> A formula's subscript just counts
+            atoms.
+          </li>
+        </ul>
+        <p className="mt-3">
+          Glucose (<Chem>C6H12O6</Chem>) has a "6" after the C too — but that's a subscript
+          meaning "6 carbon atoms here," not carbon's atomic number. Same digit, unrelated
+          meaning.
         </p>
       </ConfusionNote>
 
