@@ -1,4 +1,5 @@
 import { useState } from "react";
+import ChemText from "../common/ChemText";
 
 export default function Flashcard({ front, back }) {
   const [flipped, setFlipped] = useState(false);
@@ -14,7 +15,7 @@ export default function Flashcard({ front, back }) {
         {flipped ? "Answer" : "Question"} · tap to flip
       </span>
       <span className="block font-body text-sm font-medium text-ink-900 sm:text-base">
-        {flipped ? back : front}
+        <ChemText>{flipped ? back : front}</ChemText>
       </span>
     </button>
   );

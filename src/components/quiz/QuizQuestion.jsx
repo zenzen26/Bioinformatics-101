@@ -1,4 +1,5 @@
 import { useState } from "react";
+import ChemText from "../common/ChemText";
 
 export default function QuizQuestion({ question }) {
   const [selected, setSelected] = useState(null);
@@ -8,7 +9,7 @@ export default function QuizQuestion({ question }) {
   return (
     <div className="paper-shadow rounded-sm border border-paper-line bg-paper-50 p-5">
       <p className="mb-4 font-heading text-base font-semibold text-ink-900 sm:text-lg">
-        {question.question}
+        <ChemText>{question.question}</ChemText>
       </p>
 
       <div className="flex flex-col gap-2">
@@ -31,7 +32,7 @@ export default function QuizQuestion({ question }) {
               onClick={() => setSelected(index)}
               className={`rounded-sm border px-4 py-2.5 text-left text-sm text-ink-800 transition-colors disabled:cursor-default sm:text-base ${stateClasses}`}
             >
-              {option}
+              <ChemText>{option}</ChemText>
             </button>
           );
         })}
@@ -45,7 +46,7 @@ export default function QuizQuestion({ question }) {
             }`}
           >
             <span className="font-semibold">{isCorrect ? "Correct. " : "Not quite. "}</span>
-            {question.explanation}
+            <ChemText>{question.explanation}</ChemText>
           </p>
           <button
             type="button"
