@@ -1,0 +1,10 @@
+[
+  {
+    "id": "example-chapter",
+    "unit": "Getting Started",
+    "title": "Example Chapter",
+    "summary": "Placeholder chapter used to verify the flashcard and quiz pipeline end to end. Replace once the real roadmap is provided.",
+    "estMinutes": 5,
+    "published": false
+  }
+]

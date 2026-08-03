@@ -1,0 +1,29 @@
+{
+  "chapterId": "example-chapter",
+  "questions": [
+    {
+      "id": "ec-q1",
+      "question": "Which of the following is NOT a component of a nucleotide?",
+      "options": [
+        "A sugar",
+        "A phosphate group",
+        "A nitrogenous base",
+        "An amino group"
+      ],
+      "correctIndex": 3,
+      "explanation": "Nucleotides are made of a sugar, a phosphate group, and a nitrogenous base. An amino group is part of an amino acid, not a nucleotide."
+    },
+    {
+      "id": "ec-q2",
+      "question": "What does 'genome' refer to?",
+      "options": [
+        "A single gene on a chromosome",
+        "The complete set of genetic material in an organism",
+        "A protein encoded by DNA",
+        "The process of DNA replication"
+      ],
+      "correctIndex": 1,
+      "explanation": "The genome is the complete set of genetic material (DNA) found in an organism, not a single gene or protein."
+    }
+  ]
+}

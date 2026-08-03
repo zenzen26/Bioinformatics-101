@@ -1,0 +1,20 @@
+[
+  {
+    "id": "nucleotide",
+    "term": "Nucleotide",
+    "shortDefinition": "The basic building block of DNA and RNA, made of a sugar, a phosphate group, and a nitrogenous base.",
+    "chapterRefs": []
+  },
+  {
+    "id": "amino-acid",
+    "term": "Amino Acid",
+    "shortDefinition": "The basic building block of proteins, containing an amino group, a carboxyl group, and a variable side chain.",
+    "chapterRefs": []
+  },
+  {
+    "id": "genome",
+    "term": "Genome",
+    "shortDefinition": "The complete set of genetic material (DNA) found in an organism.",
+    "chapterRefs": []
+  }
+]
