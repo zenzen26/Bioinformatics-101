@@ -1,20 +1,147 @@
 [
   {
-    "id": "nucleotide",
-    "term": "Nucleotide",
-    "shortDefinition": "The basic building block of DNA and RNA, made of a sugar, a phosphate group, and a nitrogenous base.",
-    "chapterRefs": []
+    "id": "atom",
+    "term": "Atom",
+    "shortDefinition": "The smallest unit of an element that still has that element's chemical identity — a nucleus of protons and neutrons surrounded by electrons."
   },
   {
-    "id": "amino-acid",
-    "term": "Amino Acid",
-    "shortDefinition": "The basic building block of proteins, containing an amino group, a carboxyl group, and a variable side chain.",
-    "chapterRefs": []
+    "id": "molecule",
+    "term": "Molecule",
+    "shortDefinition": "A discrete group of two or more atoms held together by covalent bonds, acting as a single unit (e.g. one H2O)."
   },
   {
-    "id": "genome",
-    "term": "Genome",
-    "shortDefinition": "The complete set of genetic material (DNA) found in an organism.",
-    "chapterRefs": []
+    "id": "compound",
+    "term": "Compound",
+    "shortDefinition": "A substance made of two or more different elements chemically bonded together in a fixed ratio, such as H2O or NaCl."
+  },
+  {
+    "id": "element",
+    "term": "Element",
+    "shortDefinition": "A pure substance made of only one type of atom, distinguished from every other element by its number of protons."
+  },
+  {
+    "id": "atomic-number",
+    "term": "Atomic number",
+    "shortDefinition": "The number of protons in an atom's nucleus — it uniquely identifies which element the atom is."
+  },
+  {
+    "id": "element-symbol",
+    "term": "Element symbol",
+    "shortDefinition": "The one- or two-letter standardized abbreviation for an element (e.g. C, H, Na), used the same way in every language."
+  },
+  {
+    "id": "isotope",
+    "term": "Isotope",
+    "shortDefinition": "A version of an element whose atoms have the same number of protons (same element) but a different number of neutrons."
+  },
+  {
+    "id": "chnops",
+    "term": "CHNOPS",
+    "shortDefinition": "A mnemonic for carbon, hydrogen, nitrogen, oxygen, phosphorus, and sulfur — the six elements that together make up roughly 97-98% of the mass of living organisms."
+  },
+  {
+    "id": "ion",
+    "term": "Ion",
+    "shortDefinition": "An atom or molecule that has gained or lost electrons, giving it a net positive or negative electric charge."
+  },
+  {
+    "id": "cation",
+    "term": "Cation",
+    "shortDefinition": "A positively charged ion, formed when an atom loses one or more electrons (e.g. Na+)."
+  },
+  {
+    "id": "anion",
+    "term": "Anion",
+    "shortDefinition": "A negatively charged ion, formed when an atom gains one or more electrons (e.g. Cl-)."
+  },
+  {
+    "id": "valence",
+    "term": "Valence",
+    "shortDefinition": "The fixed number of bonds an element's atoms typically form — carbon forms 4, hydrogen forms 1, oxygen typically forms 2, nitrogen typically forms 3."
+  },
+  {
+    "id": "chemical-formula",
+    "term": "Chemical formula",
+    "shortDefinition": "A compact notation listing which elements are present in a compound and how many atoms of each are in one unit of it."
+  },
+  {
+    "id": "subscript",
+    "term": "Subscript (in a formula)",
+    "shortDefinition": "A small number written after an element symbol showing how many atoms of that element are in one molecule or formula unit; no subscript means exactly 1."
+  },
+  {
+    "id": "coefficient",
+    "term": "Coefficient",
+    "shortDefinition": "A number written in front of an entire chemical formula showing how many copies of that whole molecule are present; it multiplies every atom count inside the formula."
+  },
+  {
+    "id": "ionic-compound",
+    "term": "Ionic compound",
+    "shortDefinition": "A compound formed from oppositely-charged ions held together in a repeating lattice by electrical attraction, rather than existing as discrete molecules (e.g. NaCl)."
+  },
+  {
+    "id": "formula-unit",
+    "term": "Formula unit",
+    "shortDefinition": "The simplest whole-number ratio of ions in an ionic compound's formula, used in place of 'molecule' since ionic compounds don't exist as discrete molecular units."
+  },
+  {
+    "id": "chemical-equation",
+    "term": "Chemical equation",
+    "shortDefinition": "A notation showing the reactants that transform into products during a chemical reaction, written with an arrow between them."
+  },
+  {
+    "id": "reactant",
+    "term": "Reactant",
+    "shortDefinition": "A starting substance in a chemical reaction, written on the left side of the equation's arrow."
+  },
+  {
+    "id": "product",
+    "term": "Product",
+    "shortDefinition": "A substance produced by a chemical reaction, written on the right side of the equation's arrow."
+  },
+  {
+    "id": "balancing",
+    "term": "Balancing (an equation)",
+    "shortDefinition": "Adjusting the coefficients in a chemical equation so the total number of atoms of each element is identical on both the reactant and product sides."
+  },
+  {
+    "id": "conservation-of-mass",
+    "term": "Law of conservation of mass",
+    "shortDefinition": "In an ordinary chemical reaction, atoms are neither created nor destroyed, only rearranged into new combinations — so atom counts stay constant from reactants to products."
+  },
+  {
+    "id": "covalent-bond",
+    "term": "Covalent bond",
+    "shortDefinition": "A connection between two atoms formed by sharing electrons."
+  },
+  {
+    "id": "skeletal-formula",
+    "term": "Skeletal formula",
+    "shortDefinition": "A shorthand drawing style for organic molecules where unlabeled vertices represent carbon atoms and hydrogens on carbon are omitted, showing only the molecule's bond connectivity."
+  },
+  {
+    "id": "vertex",
+    "term": "Vertex",
+    "shortDefinition": "In a skeletal formula, a point where two or more bond lines meet; by default it represents an unlabeled carbon atom."
+  },
+  {
+    "id": "heteroatom",
+    "term": "Heteroatom",
+    "shortDefinition": "In organic chemistry notation, any atom that is not carbon or hydrogen (e.g. O, N, S, Cl); heteroatoms are always written out explicitly in skeletal formulas."
+  },
+  {
+    "id": "aromatic-ring",
+    "term": "Aromatic ring",
+    "shortDefinition": "A ring structure (such as benzene's hexagon) with alternating double bonds and special stability, chemically distinct from a plain single-bonded ring of the same shape."
+  },
+  {
+    "id": "cyclohexane",
+    "term": "Cyclohexane",
+    "shortDefinition": "A six-membered ring of carbons connected only by single bonds (formula C6H12), often confused visually with benzene since both are drawn as a hexagon."
+  },
+  {
+    "id": "benzene",
+    "term": "Benzene",
+    "shortDefinition": "A six-membered aromatic ring of carbons with alternating double bonds (formula C6H6), the prototypical aromatic ring found throughout biochemistry."
   }
 ]

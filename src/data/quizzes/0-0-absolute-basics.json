@@ -1,0 +1,72 @@
+{
+  "chapterId": "0-0-absolute-basics",
+  "questions": [
+    {
+      "id": "0-0-q1",
+      "question": "Two atoms have the same atomic number but a different number of neutrons. What is true about them?",
+      "options": [
+        "They are different elements",
+        "They are the same element, but different isotopes",
+        "One is an ion and the other is not",
+        "They cannot both exist"
+      ],
+      "correctIndex": 1,
+      "explanation": "Atomic number (proton count) defines the element. A different neutron count with the same proton count just means a different isotope of the same element."
+    },
+    {
+      "id": "0-0-q2",
+      "question": "How many total atoms are represented by 3H2O?",
+      "options": ["3", "6", "9", "12"],
+      "correctIndex": 2,
+      "explanation": "The coefficient 3 multiplies the whole molecule: 3 x (2 H + 1 O) = 6 hydrogen + 3 oxygen = 9 atoms total."
+    },
+    {
+      "id": "0-0-q3",
+      "question": "Why is NaCl described as a 'formula unit' rather than a molecule?",
+      "options": [
+        "Because it only has one atom of each element",
+        "Because it's an ionic compound held together in a repeating lattice, not a discrete bonded pair",
+        "Because sodium and chlorine can't bond at all",
+        "Because it doesn't have a fixed ratio of elements"
+      ],
+      "correctIndex": 1,
+      "explanation": "NaCl is an ionic compound: Na+ and Cl- ions held together by electrical attraction in a repeating crystal lattice, so the formula reflects the simplest ion ratio rather than a single discrete molecule."
+    },
+    {
+      "id": "0-0-q4",
+      "question": "In the unbalanced equation CH4 + O2 -> CO2 + H2O, what coefficients balance it correctly?",
+      "options": [
+        "CH4 + O2 -> CO2 + H2O (already balanced)",
+        "CH4 + 2O2 -> CO2 + 2H2O",
+        "2CH4 + O2 -> CO2 + H2O",
+        "CH4 + 2O2 -> 2CO2 + H2O"
+      ],
+      "correctIndex": 1,
+      "explanation": "Carbon already matches (1=1). Hydrogen needs a coefficient of 2 on H2O to get 4 H on both sides. Oxygen then needs a coefficient of 2 on O2 to supply the resulting 4 O total on the right."
+    },
+    {
+      "id": "0-0-q5",
+      "question": "A skeletal structure shows a hexagon with alternating double bonds. What does this most likely represent?",
+      "options": [
+        "Cyclohexane (C6H12)",
+        "Benzene, an aromatic ring (C6H6)",
+        "A ring of six oxygen atoms",
+        "Glucose in its ring form"
+      ],
+      "correctIndex": 1,
+      "explanation": "A hexagon with alternating double bonds is benzene, an aromatic ring, formula C6H6 — each carbon has only 1 implied hydrogen because 3 of its 4 bonds are used within the ring system. A plain all-single-bond hexagon would instead be cyclohexane, C6H12."
+    },
+    {
+      "id": "0-0-q6",
+      "question": "Why can't you balance a chemical equation by editing the subscripts inside a formula?",
+      "options": [
+        "Subscripts can only ever be even numbers",
+        "Editing a subscript changes what substance is being described, not just its quantity",
+        "Subscripts are fixed by international law and cannot be changed",
+        "It actually is fine to edit subscripts when balancing"
+      ],
+      "correctIndex": 1,
+      "explanation": "A subscript defines a specific substance's composition (e.g. H2O vs. a hypothetical H4O2 would be a different molecule entirely). Only coefficients — which scale whole molecules — should be adjusted when balancing."
+    }
+  ]
+}

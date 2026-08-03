@@ -3,7 +3,7 @@ import Layout from "./components/layout/Layout";
 import Home from "./pages/Home";
 import Roadmap from "./pages/Roadmap";
 import Glossary from "./pages/Glossary";
-import ChapterExample from "./pages/ChapterExample";
+import Chapter0_0 from "./pages/chapters/Chapter0_0";
 
 export default function App() {
   return (
@@ -12,7 +12,7 @@ export default function App() {
         <Route path="/" element={<Home />} />
         <Route path="/roadmap" element={<Roadmap />} />
         <Route path="/glossary" element={<Glossary />} />
-        <Route path="/chapters/example-chapter" element={<ChapterExample />} />
+        <Route path="/chapters/0-0-absolute-basics" element={<Chapter0_0 />} />
       </Route>
     </Routes>
   );

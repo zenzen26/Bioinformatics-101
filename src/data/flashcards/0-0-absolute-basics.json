@@ -1,0 +1,55 @@
+{
+  "chapterId": "0-0-absolute-basics",
+  "cards": [
+    {
+      "id": "0-0-fc-1",
+      "front": "What is the difference between a molecule and a compound?",
+      "back": "A molecule is any two or more atoms bonded together (even the same element, like O2). A compound is a molecule (or ionic structure) made of two or more DIFFERENT elements. Every compound is a molecule, but not every molecule is a compound."
+    },
+    {
+      "id": "0-0-fc-2",
+      "front": "What does an atom's atomic number tell you?",
+      "back": "Its number of protons, which uniquely identifies the element. Same atomic number = same element, regardless of neutron count (isotope)."
+    },
+    {
+      "id": "0-0-fc-3",
+      "front": "What does CHNOPS stand for, and why does it matter?",
+      "back": "Carbon, Hydrogen, Nitrogen, Oxygen, Phosphorus, Sulfur — the six elements that make up roughly 97-98% of living biomass."
+    },
+    {
+      "id": "0-0-fc-4",
+      "front": "In a chemical formula, what's the difference between a subscript and a coefficient?",
+      "back": "A subscript (small number after a symbol) counts atoms inside one molecule; no subscript means 1. A coefficient (in front of the whole formula) counts how many whole molecules there are, multiplying everything inside."
+    },
+    {
+      "id": "0-0-fc-5",
+      "front": "Why is NaCl called a 'formula unit' instead of a molecule?",
+      "back": "NaCl is an ionic compound — Na+ and Cl- ions held together in a repeating crystal lattice, not a discrete bonded pair like H2O. The formula shows the simplest ion ratio, not one physical unit."
+    },
+    {
+      "id": "0-0-fc-6",
+      "front": "What does the law of conservation of mass require of a balanced chemical equation?",
+      "back": "The total count of each element must match on both the reactant and product sides, because atoms are only rearranged in a reaction, never created or destroyed."
+    },
+    {
+      "id": "0-0-fc-7",
+      "front": "What is the balanced equation for photosynthesis?",
+      "back": "6CO2 + 6H2O + light energy -> C6H12O6 + 6O2"
+    },
+    {
+      "id": "0-0-fc-8",
+      "front": "In a skeletal (line-angle) structure, what does an unlabeled vertex represent?",
+      "back": "A carbon atom. Hydrogens attached to it are implied, filled in up to carbon's total of 4 bonds."
+    },
+    {
+      "id": "0-0-fc-9",
+      "front": "Why are cyclohexane and benzene easy to confuse, and how do you tell them apart?",
+      "back": "Both are drawn as a plain hexagon. Cyclohexane has all single bonds (C6H12, 2 implied H per carbon). Benzene has alternating double bonds (C6H6, 1 implied H per carbon) — always check for double bonds before assuming the formula."
+    },
+    {
+      "id": "0-0-fc-10",
+      "front": "Are all heteroatoms treated the same way as carbon in a skeletal structure?",
+      "back": "No — heteroatoms (any atom that isn't carbon or hydrogen, like O, N, S) are always written out explicitly, and any hydrogens attached to them are also drawn, unlike the implied hydrogens on carbon."
+    }
+  ]
+}
