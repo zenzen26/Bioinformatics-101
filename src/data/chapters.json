@@ -1,10 +1,29 @@
 [
   {
-    "id": "example-chapter",
-    "unit": "Getting Started",
-    "title": "Example Chapter",
-    "summary": "Placeholder chapter used to verify the flashcard and quiz pipeline end to end. Replace once the real roadmap is provided.",
-    "estMinutes": 5,
+    "id": "0-0-absolute-basics",
+    "unit": "Unit 0 — Chemistry Foundations",
+    "number": "0.0",
+    "title": "Absolute basics: periodic table, formulas & chemical sentences",
+    "summary": "Atoms, molecules and compounds, the biology-relevant corner of the periodic table, reading chemical formulas and equations, and skeletal (line-angle) structure notation.",
+    "estMinutes": 35,
+    "published": true
+  },
+  {
+    "id": "0-1-atoms-bonds",
+    "unit": "Unit 0 — Chemistry Foundations",
+    "number": "0.1",
+    "title": "Atoms, bonds & molecular interactions",
+    "summary": "Covalent, ionic and hydrogen bonds, polarity, pH and acids/bases, and why water's properties matter for life.",
+    "estMinutes": 30,
+    "published": false
+  },
+  {
+    "id": "0-2-organic-chemistry-essentials",
+    "unit": "Unit 0 — Chemistry Foundations",
+    "number": "0.2",
+    "title": "Organic chemistry essentials",
+    "summary": "Functional groups, carbon backbones, and why organic chemistry underlies every biomolecule.",
+    "estMinutes": 25,
     "published": false
   }
 ]
