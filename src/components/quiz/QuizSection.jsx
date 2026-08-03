@@ -5,7 +5,10 @@ export default function QuizSection({ questions }) {
 
   return (
     <section aria-labelledby="quiz-heading" className="my-8">
-      <h3 id="quiz-heading" className="mb-4 font-heading text-lg font-bold text-ink-900 sm:text-xl">
+      <h3
+        id="quiz-heading"
+        className="underline-squiggle mb-6 inline-block font-heading text-lg font-bold text-ink-900 sm:text-xl"
+      >
         Check your understanding
       </h3>
       <div className="flex flex-col gap-4">

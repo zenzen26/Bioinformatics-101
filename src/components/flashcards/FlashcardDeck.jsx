@@ -5,10 +5,13 @@ export default function FlashcardDeck({ cards }) {
 
   return (
     <section aria-labelledby="flashcards-heading" className="my-8">
-      <h3 id="flashcards-heading" className="mb-4 font-heading text-lg font-bold text-ink-900 sm:text-xl">
+      <h3
+        id="flashcards-heading"
+        className="underline-squiggle mb-6 inline-block font-heading text-lg font-bold text-ink-900 sm:text-xl"
+      >
         Flashcards
       </h3>
-      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="grid grid-cols-1 items-start gap-5 pt-1 sm:grid-cols-2 lg:grid-cols-3">
         {cards.map((card) => (
           <Flashcard key={card.id} front={card.front} back={card.back} />
         ))}

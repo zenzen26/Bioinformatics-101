@@ -20,7 +20,7 @@ export default function GlossaryTerm({ id, children }) {
         onFocus={() => setOpen(true)}
         onBlur={() => setOpen(false)}
         onClick={() => setOpen((v) => !v)}
-        className="cursor-help border-b border-dotted border-teal-600 font-medium text-teal-700 underline-offset-2 focus-visible:outline-2 focus-visible:outline-teal-600"
+        className="cursor-help border-b-2 border-dotted border-teal-600 font-semibold text-ink-900 underline-offset-4 focus-visible:outline-2 focus-visible:outline-teal-600"
       >
         {children}
       </button>
@@ -29,15 +29,14 @@ export default function GlossaryTerm({ id, children }) {
         <span
           id={tooltipId}
           role="tooltip"
-          className="absolute bottom-full left-1/2 z-50 mb-2 w-56 -translate-x-1/2 rounded-lg bg-ink-900 px-3 py-2 text-left text-sm text-mist-50 shadow-lg sm:w-64"
+          className="absolute bottom-full left-1/2 z-50 mb-2 w-60 -translate-x-1/2 rounded-md border border-paper-line bg-paper-50 px-3 py-2.5 text-left sm:w-72"
         >
-          <span className="mb-0.5 block font-heading text-xs font-semibold uppercase tracking-wide text-teal-300">
+          <span className="mb-0.5 block font-heading text-xs font-bold uppercase tracking-wide text-teal-700">
             {entry.term}
           </span>
-          <span className="block text-xs leading-relaxed text-mist-100">
+          <span className="block font-body text-xs leading-relaxed text-ink-800">
             {entry.shortDefinition}
           </span>
-          <span className="absolute top-full left-1/2 -mt-px h-2 w-2 -translate-x-1/2 rotate-45 bg-ink-900" />
         </span>
       )}
     </span>

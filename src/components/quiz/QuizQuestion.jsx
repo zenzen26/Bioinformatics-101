@@ -6,7 +6,7 @@ export default function QuizQuestion({ question }) {
   const isCorrect = selected === question.correctIndex;
 
   return (
-    <div className="rounded-xl border border-mist-200 bg-white p-5">
+    <div className="paper-shadow rounded-sm border border-paper-line bg-paper-50 p-5">
       <p className="mb-4 font-heading text-base font-semibold text-ink-900 sm:text-lg">
         {question.question}
       </p>
@@ -16,7 +16,7 @@ export default function QuizQuestion({ question }) {
           const isSelected = selected === index;
           const isRightAnswer = index === question.correctIndex;
 
-          let stateClasses = "border-mist-200 bg-white hover:border-teal-400";
+          let stateClasses = "border-paper-line bg-paper-50 hover:border-teal-400";
           if (isAnswered && isRightAnswer) {
             stateClasses = "border-correct-500 bg-correct-100";
           } else if (isAnswered && isSelected && !isRightAnswer) {
@@ -29,7 +29,7 @@ export default function QuizQuestion({ question }) {
               type="button"
               disabled={isAnswered}
               onClick={() => setSelected(index)}
-              className={`rounded-lg border px-4 py-2.5 text-left text-sm text-ink-800 transition-colors disabled:cursor-default sm:text-base ${stateClasses}`}
+              className={`rounded-sm border px-4 py-2.5 text-left text-sm text-ink-800 transition-colors disabled:cursor-default sm:text-base ${stateClasses}`}
             >
               {option}
             </button>
@@ -38,14 +38,23 @@ export default function QuizQuestion({ question }) {
       </div>
 
       {isAnswered && (
-        <p
-          className={`mt-4 rounded-lg px-4 py-3 text-sm ${
-            isCorrect ? "bg-correct-100 text-ink-900" : "bg-incorrect-100 text-ink-900"
-          }`}
-        >
-          <span className="font-semibold">{isCorrect ? "Correct. " : "Not quite. "}</span>
-          {question.explanation}
-        </p>
+        <>
+          <p
+            className={`mt-4 rounded-sm px-4 py-3 text-sm ${
+              isCorrect ? "bg-correct-100 text-ink-900" : "bg-incorrect-100 text-ink-900"
+            }`}
+          >
+            <span className="font-semibold">{isCorrect ? "Correct. " : "Not quite. "}</span>
+            {question.explanation}
+          </p>
+          <button
+            type="button"
+            onClick={() => setSelected(null)}
+            className="mt-2 font-body text-sm font-medium text-ink-700 underline decoration-dotted underline-offset-4 hover:text-teal-700"
+          >
+            Reset
+          </button>
+        </>
       )}
     </div>
   );
