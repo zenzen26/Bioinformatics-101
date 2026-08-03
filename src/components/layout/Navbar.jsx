@@ -1,21 +1,40 @@
 import { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
 import chapters from "../../data/chapters.json";
-import { unitSlug } from "../../pages/Roadmap";
 
-function getUnits(list) {
-  const seen = new Set();
-  const units = [];
+function groupByUnit(list) {
+  const groups = [];
+  const byUnit = new Map();
   for (const chapter of list) {
-    if (!seen.has(chapter.unit)) {
-      seen.add(chapter.unit);
-      units.push(chapter.unit);
+    if (!byUnit.has(chapter.unit)) {
+      const group = { unit: chapter.unit, chapters: [] };
+      byUnit.set(chapter.unit, group);
+      groups.push(group);
     }
+    byUnit.get(chapter.unit).chapters.push(chapter);
   }
-  return units;
+  return groups;
 }
 
-const units = getUnits(chapters);
+const unitGroups = groupByUnit(chapters);
+
+function ChapterLink({ chapter, onNavigate, className }) {
+  if (chapter.published) {
+    return (
+      <Link to={`/chapters/${chapter.id}`} onClick={onNavigate} className={className}>
+        <span className="mr-1.5 font-mono text-xs text-sub-500">{chapter.number}</span>
+        {chapter.title}
+      </Link>
+    );
+  }
+  return (
+    <span className={`${className} cursor-default text-sub-500`}>
+      <span className="mr-1.5 font-mono text-xs">{chapter.number}</span>
+      {chapter.title}
+      <span className="ml-1.5 font-body text-[0.6rem] uppercase tracking-wide">soon</span>
+    </span>
+  );
+}
 
 function ChaptersNav() {
   const [open, setOpen] = useState(false);
@@ -58,20 +77,25 @@ function ChaptersNav() {
       </button>
 
       {open && (
-        <div className="paper-shadow absolute top-full left-1/2 z-40 mt-2 w-64 -translate-x-1/2 rounded-md border border-paper-line bg-paper-50 p-2">
-          <ul className="flex flex-col gap-0.5">
-            {units.map((unit) => (
-              <li key={unit}>
-                <Link
-                  to={`/roadmap#${unitSlug(unit)}`}
-                  onClick={() => setOpen(false)}
-                  className="block rounded-sm px-3 py-1.5 font-body text-sm text-ink-700 hover:text-teal-700"
-                >
-                  {unit}
-                </Link>
-              </li>
-            ))}
-          </ul>
+        <div className="paper-shadow absolute top-full left-1/2 z-40 mt-2 w-80 -translate-x-1/2 rounded-md border border-paper-line bg-paper-50 p-4">
+          {unitGroups.map((group) => (
+            <div key={group.unit} className="mb-3 last:mb-0">
+              <p className="font-body text-[0.65rem] font-semibold uppercase tracking-wide text-sub-500">
+                {group.unit}
+              </p>
+              <ul className="mt-1.5 flex flex-col gap-0.5">
+                {group.chapters.map((chapter) => (
+                  <li key={chapter.id}>
+                    <ChapterLink
+                      chapter={chapter}
+                      onNavigate={() => setOpen(false)}
+                      className="block rounded-sm px-1.5 py-1 font-body text-sm text-ink-700 hover:text-teal-700"
+                    />
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
         </div>
       )}
     </div>
@@ -160,19 +184,24 @@ export default function Navbar() {
               >
                 Chapters
               </NavLink>
-              <ul className="ml-2 flex flex-col gap-0.5 border-l border-paper-line pl-3">
-                {units.map((unit) => (
-                  <li key={unit}>
-                    <Link
-                      to={`/roadmap#${unitSlug(unit)}`}
-                      onClick={() => setMenuOpen(false)}
-                      className="block rounded-lg px-3 py-1.5 font-body text-sm text-ink-700"
-                    >
-                      {unit}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
+              {unitGroups.map((group) => (
+                <div key={group.unit} className="ml-2 mt-1 border-l border-paper-line pl-3">
+                  <p className="px-1.5 py-1 font-body text-[0.65rem] font-semibold uppercase tracking-wide text-sub-500">
+                    {group.unit}
+                  </p>
+                  <ul className="flex flex-col gap-0.5">
+                    {group.chapters.map((chapter) => (
+                      <li key={chapter.id}>
+                        <ChapterLink
+                          chapter={chapter}
+                          onNavigate={() => setMenuOpen(false)}
+                          className="block rounded-lg px-1.5 py-1.5 font-body text-sm text-ink-700"
+                        />
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
             </li>
 
             <li className="mt-1">
