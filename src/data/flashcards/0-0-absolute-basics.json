@@ -4,7 +4,7 @@
     {
       "id": "0-0-fc-1",
       "front": "What is the difference between a molecule and a compound?",
-      "back": "A molecule is any two or more atoms bonded together (even the same element, like O2). A compound is a molecule (or ionic structure) made of two or more DIFFERENT elements. Every compound is a molecule, but not every molecule is a compound."
+      "back": "A molecule is any two or more atoms bonded together (even the same element, like {{O2}}). A compound is a molecule (or ionic structure) made of two or more DIFFERENT elements. Every compound is a molecule, but not every molecule is a compound."
     },
     {
       "id": "0-0-fc-2",
@@ -24,7 +24,7 @@
     {
       "id": "0-0-fc-5",
       "front": "Why is NaCl called a 'formula unit' instead of a molecule?",
-      "back": "NaCl is an ionic compound — Na+ and Cl- ions held together in a repeating crystal lattice, not a discrete bonded pair like H2O. The formula shows the simplest ion ratio, not one physical unit."
+      "back": "NaCl is an ionic compound — {{Na+}} and {{Cl-}} ions held together in a repeating crystal lattice, not a discrete bonded pair like {{H2O}}. The formula shows the simplest ion ratio, not one physical unit."
     },
     {
       "id": "0-0-fc-6",
@@ -34,7 +34,7 @@
     {
       "id": "0-0-fc-7",
       "front": "What is the balanced equation for photosynthesis?",
-      "back": "6CO2 + 6H2O + light energy -> C6H12O6 + 6O2"
+      "back": "{{6CO2 + 6H2O -> C6H12O6 + 6O2}} (plus light energy, not shown as a reactant)"
     },
     {
       "id": "0-0-fc-8",
@@ -44,7 +44,7 @@
     {
       "id": "0-0-fc-9",
       "front": "Why are cyclohexane and benzene easy to confuse, and how do you tell them apart?",
-      "back": "Both are drawn as a plain hexagon. Cyclohexane has all single bonds (C6H12, 2 implied H per carbon). Benzene has alternating double bonds (C6H6, 1 implied H per carbon) — always check for double bonds before assuming the formula."
+      "back": "Both are drawn as a plain hexagon. Cyclohexane has all single bonds ({{C6H12}}, 2 implied H per carbon). Benzene has alternating double bonds ({{C6H6}}, 1 implied H per carbon) — always check for double bonds before assuming the formula."
     },
     {
       "id": "0-0-fc-10",

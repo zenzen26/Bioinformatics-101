@@ -15,10 +15,10 @@
     },
     {
       "id": "0-0-q2",
-      "question": "How many total atoms are represented by 3H2O?",
-      "options": ["3", "6", "9", "12"],
+      "question": "How many total atoms are represented by {{4CO2}}?",
+      "options": ["4", "8", "12", "16"],
       "correctIndex": 2,
-      "explanation": "The coefficient 3 multiplies the whole molecule: 3 x (2 H + 1 O) = 6 hydrogen + 3 oxygen = 9 atoms total."
+      "explanation": "The coefficient 4 multiplies the whole molecule: 4 x (1 C + 2 O) = 4 carbon + 8 oxygen = 12 atoms total."
     },
     {
       "id": "0-0-q3",
@@ -30,31 +30,26 @@
         "Because it doesn't have a fixed ratio of elements"
       ],
       "correctIndex": 1,
-      "explanation": "NaCl is an ionic compound: Na+ and Cl- ions held together by electrical attraction in a repeating crystal lattice, so the formula reflects the simplest ion ratio rather than a single discrete molecule."
+      "explanation": "NaCl is an ionic compound: {{Na+}} and {{Cl-}} ions held together by electrical attraction in a repeating crystal lattice, so the formula reflects the simplest ion ratio rather than a single discrete molecule."
     },
     {
       "id": "0-0-q4",
-      "question": "In the unbalanced equation CH4 + O2 -> CO2 + H2O, what coefficients balance it correctly?",
+      "question": "In the unbalanced equation {{H2 + O2 -> H2O}}, what coefficients balance it correctly?",
       "options": [
-        "CH4 + O2 -> CO2 + H2O (already balanced)",
-        "CH4 + 2O2 -> CO2 + 2H2O",
-        "2CH4 + O2 -> CO2 + H2O",
-        "CH4 + 2O2 -> 2CO2 + H2O"
+        "{{H2 + O2 -> H2O}} (already balanced)",
+        "{{2H2 + O2 -> 2H2O}}",
+        "{{H2 + 2O2 -> H2O}}",
+        "{{2H2 + 2O2 -> H2O}}"
       ],
       "correctIndex": 1,
-      "explanation": "Carbon already matches (1=1). Hydrogen needs a coefficient of 2 on H2O to get 4 H on both sides. Oxygen then needs a coefficient of 2 on O2 to supply the resulting 4 O total on the right."
+      "explanation": "Hydrogen has 2 on the left already, but water needs a coefficient of 2 to also give 4 H on the right (2 x 2H = 4H), so also 2H2 on the left to match. Oxygen: left has 2 O (from O2), right now has 2 O (from 2H2O) — already equal once hydrogen is fixed. Final check: 2H2 + O2 -> 2H2O gives 4 H and 2 O on both sides."
     },
     {
       "id": "0-0-q5",
-      "question": "A skeletal structure shows a hexagon with alternating double bonds. What does this most likely represent?",
-      "options": [
-        "Cyclohexane (C6H12)",
-        "Benzene, an aromatic ring (C6H6)",
-        "A ring of six oxygen atoms",
-        "Glucose in its ring form"
-      ],
-      "correctIndex": 1,
-      "explanation": "A hexagon with alternating double bonds is benzene, an aromatic ring, formula C6H6 — each carbon has only 1 implied hydrogen because 3 of its 4 bonds are used within the ring system. A plain all-single-bond hexagon would instead be cyclohexane, C6H12."
+      "question": "A skeletal structure shows a plain hexagon with only single bonds (no double bonds drawn). How many implied hydrogens does each carbon vertex have?",
+      "options": ["0", "1", "2", "3"],
+      "correctIndex": 2,
+      "explanation": "Every vertex in an all-single-bond hexagon has exactly 2 ring bonds drawn (one to each neighbor), and carbon always totals 4 bonds — so 2 bonds are still unaccounted for, filled in as 2 implied hydrogens per carbon. This is what makes it cyclohexane rather than benzene."
     },
     {
       "id": "0-0-q6",
@@ -66,7 +61,7 @@
         "It actually is fine to edit subscripts when balancing"
       ],
       "correctIndex": 1,
-      "explanation": "A subscript defines a specific substance's composition (e.g. H2O vs. a hypothetical H4O2 would be a different molecule entirely). Only coefficients — which scale whole molecules — should be adjusted when balancing."
+      "explanation": "A subscript defines a specific substance's composition (e.g. {{H2O}} vs. a hypothetical {{H4O2}} would be a different molecule entirely). Only coefficients — which scale whole molecules — should be adjusted when balancing."
     }
   ]
 }

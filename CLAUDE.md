@@ -16,6 +16,12 @@ Vite + React + Tailwind v4 (CSS-first config, no `tailwind.config.js`).
   - Component `title`/`question`/`answer` props that may contain a formula must be passed as JSX
     (e.g. `title={<><Chem>2C</Chem> vs <Chem>C2</Chem></>}`), not plain strings, since plain
     strings can't carry `<sub>`/`<sup>`.
+  - JSON-driven strings (flashcards, quiz questions/options/explanations) can't hold JSX, so wrap
+    formulas in `{{...}}` markers (e.g. `"How many atoms in {{3H2O}}?"`) and render the field
+    through `<ChemText>` (`src/components/common/ChemText.jsx`), which splits on the markers and
+    renders each one through `<Chem>`. Don't try to auto-detect formulas in plain text — it's
+    unreliable (misses things like `NaCl`/`Na+` that have no digits, mis-splits equations with
+    embedded `+`/`->`) — explicit markers are the only approach that's actually correct.
   - When contrasting coefficient vs. subscript vs. superscript-charge in the same place (e.g. a
     comparison table), label each example explicitly (e.g. a small "coefficient" / "subscript" /
     "top-left" tag) — don't rely on font size alone to carry the distinction, since two numbers of
@@ -23,6 +29,12 @@ Vite + React + Tailwind v4 (CSS-first config, no `tailwind.config.js`).
 - Every chapter ends with: flashcards → verifiable MCQ quiz → resources & references. Small
   ungraded "mini-check" questions (`MiniCheck` component) go inline after each sub-section, not
   bundled at the end.
+- **Quiz questions must never reuse the same numbers/molecules as a worked example or mini-check
+  already shown earlier in the same chapter.** A quiz answerable purely from memorizing a number
+  seen two paragraphs up tests recall, not understanding. Test the same underlying skill with
+  different inputs instead (e.g. if the chapter worked through balancing `CH4 + O2 -> CO2 + H2O`,
+  the quiz should balance a different equation, like `H2 + O2 -> H2O`, not the same one).
+  Flashcards are the exception — reinforcing the exact worked example is their job.
 - Any technical term introduced in chapter prose should be wrapped in `<GlossaryTerm id="...">`
   on first use, with a matching entry added to `src/data/glossary.json`.
 - Verify facts against primary/authoritative sources (OpenStax, IUPAC Gold Book, LibreTexts,
