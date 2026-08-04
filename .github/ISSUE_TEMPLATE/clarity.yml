@@ -1,0 +1,27 @@
+name: Confusing or hard to follow
+description: The content is correct, but the explanation, wording, or ordering is confusing.
+title: "[Clarity] "
+labels: ["clarity"]
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Where is it?
+      description: Page URL or chapter/section.
+      placeholder: https://zenzen26.github.io/Bioinformatics-101/chapters/0-0-absolute-basics#0-0-4-skeletal
+    validations:
+      required: true
+  - type: textarea
+    id: confusing
+    attributes:
+      label: What's confusing about it?
+      description: What did you expect to understand, and where did it lose you?
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Any idea what would make it clearer?
+      description: Optional — a rewording, an example, a diagram, anything that would have helped.
+    validations:
+      required: false

@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Glossary term missing or wrong
+    url: https://github.com/zenzen26/Bioinformatics-101/issues/new?template=content-error.yml
+    about: If a glossary tooltip definition is wrong, use the Content error template and mention it's a glossary entry.

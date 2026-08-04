@@ -1,0 +1,19 @@
+name: New content request
+description: Request a topic, chapter, or subsection that doesn't exist yet.
+title: "[New content] "
+labels: ["new-content"]
+body:
+  - type: textarea
+    id: topic
+    attributes:
+      label: What topic or concept?
+      description: Be as specific as you can — a whole chapter, or a gap inside an existing one.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why does it matter / where does it fit?
+      description: Where in the roadmap should this go, or why is it worth covering?
+    validations:
+      required: false

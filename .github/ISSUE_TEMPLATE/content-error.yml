@@ -1,0 +1,37 @@
+name: Content error
+description: Something on the site is factually wrong — a formula, definition, date, equation, or fact.
+title: "[Content error] "
+labels: ["content-error"]
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Where is it?
+      description: Page URL or chapter/section (e.g. "Chapter 0.0, section 0.0.3 — photosynthesis equation").
+      placeholder: https://zenzen26.github.io/Bioinformatics-101/chapters/0-0-absolute-basics#0-0-3-equations
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: What does it currently say?
+      description: Quote or paraphrase the incorrect content.
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: What should it say instead?
+      description: The correct fact, with a source if you have one (textbook, paper, IUPAC, etc).
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: How wrong is it?
+      options:
+        - Minor — a typo or slightly imprecise wording
+        - Moderate — misleading but not dangerous
+        - Major — flatly incorrect, could teach the wrong thing
+    validations:
+      required: true
