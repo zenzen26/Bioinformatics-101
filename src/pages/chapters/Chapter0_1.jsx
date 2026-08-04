@@ -16,6 +16,7 @@ import {
   PolarityGeometryDiagram,
   HydrogenBondDiagram,
   BoilingWaterDiagram,
+  IceLatticeDiagram,
   LondonDispersionDiagram,
   HydrophobicClusterDiagram,
   PhScaleDiagram,
@@ -527,6 +528,18 @@ export default function Chapter0_1() {
         ]}
       />
 
+      <div className="mt-4">
+        <IceLatticeDiagram />
+      </div>
+
+      <p className="mt-4 font-body text-sm leading-relaxed text-ink-700 sm:text-base">
+        Most substances get <em>denser</em> when they freeze — lower kinetic energy lets
+        molecules pack closer together. Water does the opposite: freezing locks hydrogen bonds
+        into a fixed, repeating hexagonal lattice that holds molecules{" "}
+        <em>farther apart</em> than the disordered liquid does. Same mass, more volume: ice is
+        less dense, and floats.
+      </p>
+
       <p className="font-body text-sm leading-relaxed text-ink-700 sm:text-base">
         Water as a <GlossaryTerm id="solvent">solvent</GlossaryTerm> is worth expanding: because
         water is polar, it can surround ionic compounds like NaCl (<SectionLink to="0-1-1-ionic">0.1.1</SectionLink>)
@@ -535,6 +548,34 @@ export default function Chapter0_1() {
         same polarity is why oils and fats (nonpolar) don't mix with water, setting up the
         hydrophobic effect from <SectionLink to="0-1-5-hydrophobic">0.1.5</SectionLink>.
       </p>
+
+      <Callout title={<>The rule underneath all of this: "like dissolves like"</>}>
+        <p>
+          <GlossaryTerm id="hydrophilic">Hydrophilic</GlossaryTerm> and{" "}
+          <GlossaryTerm id="hydrophobic-interaction">hydrophobic</GlossaryTerm> aren't two separate
+          phenomena — they're both consequences of one rule: a substance dissolves well in a
+          solvent with <em>similar</em> polarity, and dissolves poorly in one with{" "}
+          <em>opposite</em> polarity.
+        </p>
+        <ul className="mt-2 flex flex-col gap-1.5">
+          <li>
+            Polar/ionic solute + polar solvent (water) → dissolves. Salt and sugar in water.
+          </li>
+          <li>
+            Nonpolar solute + nonpolar solvent → dissolves. Grease in oil.
+          </li>
+          <li>
+            Nonpolar solute + polar solvent (water) → doesn't dissolve — this is exactly what
+            "hydrophobic" and "insoluble in water" both describe, same fact, two names.
+          </li>
+        </ul>
+        <p className="mt-2">
+          Trace it back further: whether something is polar or nonpolar comes down to
+          electronegativity and geometry (<SectionLink to="0-1-2-electronegativity">0.1.2</SectionLink>)
+          — so "like dissolves like" is really the same bond-polarity logic from the start of this
+          chapter, just applied to whole substances instead of single bonds.
+        </p>
+      </Callout>
 
       <MiniCheck
         question="Water has an unusually high specific heat compared to most substances. What is the hydrogen-bonding explanation, and why does it matter biologically?"

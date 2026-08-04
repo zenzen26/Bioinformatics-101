@@ -237,6 +237,85 @@ export function BoilingWaterDiagram() {
   );
 }
 
+/** Liquid water (closely-packed molecules, constantly forming/breaking H-bonds)
+ *  vs. ice (a real 6-molecule hexagon ring, fixed H-bonds along each edge,
+ *  open space in the center) — why ice is less dense */
+export function IceLatticeDiagram() {
+  const scale = 0.68;
+
+  // liquid: molecules at varied angles, packed close, gaps between them small
+  const liquidMolecules = [
+    { x: 45, y: 50, rot: 10 },
+    { x: 85, y: 40, rot: -25 },
+    { x: 50, y: 95, rot: 40 },
+    { x: 95, y: 90, rot: -10 },
+  ];
+  const liquidBonds = [
+    [[62, 44], [80, 48]],
+    [[58, 68], [62, 82]],
+    [[95, 62], [98, 78]],
+  ];
+
+  // ice: 6 molecules at true hexagon vertices, each rotated so one H points
+  // along the ring toward the next molecule's O — a real hexagon ring, per
+  // ice's actual crystal structure, with open space in the middle
+  const hexCx = 95;
+  const hexCy = 95;
+  const hexR = 58;
+  const iceMolecules = Array.from({ length: 6 }, (_, i) => {
+    const angle = (Math.PI / 180) * (60 * i - 90);
+    return {
+      x: hexCx + hexR * Math.cos(angle),
+      y: hexCy + hexR * Math.sin(angle),
+      // point outward, roughly tangent to the ring, so H's face neighbors
+      rot: 60 * i + 30,
+    };
+  });
+  const iceBonds = iceMolecules.map((m, i) => {
+    const next = iceMolecules[(i + 1) % 6];
+    // shrink the line slightly toward the ring so it reads as molecule-to-molecule
+    const t = 0.22;
+    return [
+      [m.x + (next.x - m.x) * t, m.y + (next.y - m.y) * t],
+      [m.x + (next.x - m.x) * (1 - t), m.y + (next.y - m.y) * (1 - t)],
+    ];
+  });
+
+  return (
+    <Wrapper caption="Freezing usually packs molecules tighter (denser solid). Water is the exception: fixed hydrogen bonds arrange molecules into an open hexagonal ring with empty space in the middle — so ice is less dense than liquid water and floats.">
+      <svg viewBox="0 0 370 200" width="370" height="200" role="img" aria-label="Comparison of closely-packed liquid water molecules on the left with a real six-molecule hexagon ring held together by fixed hydrogen bonds in ice on the right, leaving open space in the center">
+        <g>
+          {liquidBonds.map(([p1, p2], i) => (
+            <line key={i} x1={p1[0]} y1={p1[1]} x2={p2[0]} y2={p2[1]} stroke={ROSE} strokeWidth="1.25" strokeDasharray="3 2" />
+          ))}
+          {liquidMolecules.map((m, i) => (
+            <g key={i} transform={`rotate(${m.rot} ${m.x} ${m.y})`}>
+              <TinyWaterMolecule cx={m.x} cy={m.y} scale={scale} />
+            </g>
+          ))}
+          <Label x="70" y="160" color={INK} size={11} weight="700">liquid water</Label>
+          <Label x="70" y="173" color={SUB} size={9}>packed close, H-bonds form/break</Label>
+        </g>
+
+        <g transform="translate(175,0)">
+          {iceBonds.map(([p1, p2], i) => (
+            <line key={i} x1={p1[0]} y1={p1[1]} x2={p2[0]} y2={p2[1]} stroke={ROSE} strokeWidth="1.25" strokeDasharray="3 2" />
+          ))}
+          {iceMolecules.map((m, i) => (
+            <g key={i} transform={`rotate(${m.rot} ${m.x} ${m.y})`}>
+              <TinyWaterMolecule cx={m.x} cy={m.y} scale={scale} />
+            </g>
+          ))}
+          <Label x={hexCx} y={hexCy - 5} color={ROSE} size={9.5} weight="700">empty</Label>
+          <Label x={hexCx} y={hexCy + 8} color={ROSE} size={9.5} weight="700">space</Label>
+          <Label x="95" y="170" color={INK} size={11} weight="700">ice — hexagon ring</Label>
+          <Label x="95" y="183" color={SUB} size={9}>H-bonds fixed along each edge</Label>
+        </g>
+      </svg>
+    </Wrapper>
+  );
+}
+
 /** London dispersion: instantaneous dipole in one atom induces a dipole in its neighbor */
 export function LondonDispersionDiagram() {
   return (
