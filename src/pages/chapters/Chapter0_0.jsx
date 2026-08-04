@@ -50,6 +50,11 @@ const resources = [
     type: "Textbook",
   },
   {
+    title: "OpenStax Chemistry 2e — 2.4 Chemical Formulas (diatomic elements)",
+    url: "https://openstax.org/books/chemistry-2e/pages/2-4-chemical-formulas",
+    type: "Textbook",
+  },
+  {
     title: "Chemistry LibreTexts — Drawing Chemical Structures (skeletal formulas)",
     url: "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_(OpenStax)/01%3A_Structure_and_Bonding/1.12%3A_Drawing_Chemical_Structures",
     type: "Reference",
@@ -117,6 +122,30 @@ export default function Chapter0_0() {
         compound is the subset of molecules mixing more than one element. Same distinction
         applies later to DNA and proteins.
       </p>
+
+      <Callout title={<>Why write <Chem>O2</Chem> instead of just O?</>}>
+        <p>
+          Because a single, lone oxygen atom isn't the stable, naturally-occurring form. Per the{" "}
+          <GlossaryTerm id="octet-rule">octet rule</GlossaryTerm> (covered properly in{" "}
+          <SectionLink to="0-1-2-electronegativity" chapter="0-1-atoms-bonds">
+            0.1
+          </SectionLink>{" "}
+          on bonds), atoms tend toward a full outer electron shell — a lone O atom's outer shell
+          isn't full, but two oxygen atoms can each reach a more stable arrangement by sharing
+          electrons in a covalent bond. That bonded pair, <Chem>O2</Chem>, is what you'd actually
+          find in the air — not free single O atoms.
+        </p>
+        <p className="mt-2">
+          Oxygen isn't unique here: hydrogen, nitrogen, and the halogens (fluorine, chlorine,
+          bromine, iodine) are also always found as two-atom pairs in their elemental form —{" "}
+          <Chem>H2</Chem>, <Chem>N2</Chem>, <Chem>F2</Chem>, <Chem>Cl2</Chem>, <Chem>Br2</Chem>,{" "}
+          <Chem>I2</Chem>. Chemists call this whole group{" "}
+          <GlossaryTerm id="diatomic-molecule">diatomic molecules</GlossaryTerm>. Writing the bare
+          element symbol (just "O," just "H") describes one isolated atom — useful for talking
+          about atomic notation (<SectionLink to="0-0-1a-reading-notation">0.0.1a</SectionLink>)
+          — but it's not the form these seven elements actually take when left alone.
+        </p>
+      </Callout>
 
       <div className="mt-2 grid grid-cols-1 gap-4 sm:grid-cols-3">
         <AtomDiagram />
