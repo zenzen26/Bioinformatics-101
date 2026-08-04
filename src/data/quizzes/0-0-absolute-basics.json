@@ -42,7 +42,7 @@
         "{{2H2 + 2O2 -> H2O}}"
       ],
       "correctIndex": 1,
-      "explanation": "Hydrogen has 2 on the left already, but water needs a coefficient of 2 to also give 4 H on the right (2 x 2H = 4H), so also 2H2 on the left to match. Oxygen: left has 2 O (from O2), right now has 2 O (from 2H2O) — already equal once hydrogen is fixed. Final check: 2H2 + O2 -> 2H2O gives 4 H and 2 O on both sides."
+      "explanation": "Hydrogen has 2 on the left already, but water needs a coefficient of 2 to also give 4 H on the right (2 x {{2H}} = {{4H}}), so also {{2H2}} on the left to match. Oxygen: left has 2 O (from {{O2}}), right now has 2 O (from {{2H2O}}) — already equal once hydrogen is fixed. Final check: {{2H2 + O2 -> 2H2O}} gives 4 H and 2 O on both sides."
     },
     {
       "id": "0-0-q5",
@@ -65,7 +65,7 @@
     },
     {
       "id": "0-0-q7",
-      "question": "Nitrogen-15 has 7 protons and 8 neutrons. Written in four-corner notation as {{15}}N, where does the '15' sit, and what does it represent?",
+      "question": "Nitrogen-15 has 7 protons and 8 neutrons. In full atomic notation, where does the mass number '15' sit, and what does it represent?",
       "options": [
         "Bottom-left; it's the atomic number",
         "Top-left; it's the mass number (protons + neutrons)",

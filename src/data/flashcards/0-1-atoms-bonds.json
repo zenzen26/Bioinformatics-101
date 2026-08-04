@@ -8,8 +8,8 @@
     },
     {
       "id": "0-1-fc-2",
-      "front": "Why doesn't NaCl exist as discrete two-atom molecules the way H2O does?",
-      "back": "Ionic attraction is isotropic (the same in every direction), so each Na+ ion is equally attracted to every nearby Cl- ion, not just one partner. This causes ions to pack into a repeating 3D lattice instead of pairing off into discrete molecules."
+      "front": "Why doesn't NaCl exist as discrete two-atom molecules the way {{H2O}} does?",
+      "back": "Ionic attraction is isotropic (the same in every direction), so each {{Na+}} ion is equally attracted to every nearby {{Cl-}} ion, not just one partner. This causes ions to pack into a repeating 3D lattice instead of pairing off into discrete molecules."
     },
     {
       "id": "0-1-fc-3",
