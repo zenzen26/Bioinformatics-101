@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 function SectionList({ sections, activeId, onNavigate }) {
   return (
@@ -27,9 +27,33 @@ function SectionList({ sections, activeId, onNavigate }) {
   );
 }
 
+// Header is a fixed 64px (h-16); center the nav in the remaining viewport
+// height below it instead of sticking to a fixed top offset, so it isn't
+// clipped by the sticky header regardless of how tall the section list is.
+function useCenteredStickyTop(listRef) {
+  const [top, setTop] = useState(96);
+
+  useEffect(() => {
+    function recalc() {
+      const headerH = 64;
+      const listH = listRef.current?.offsetHeight ?? 0;
+      const available = window.innerHeight - headerH;
+      const centered = headerH + Math.max(0, (available - listH) / 2);
+      setTop(Math.max(headerH + 24, Math.min(centered, window.innerHeight - listH - 24)));
+    }
+    recalc();
+    window.addEventListener("resize", recalc);
+    return () => window.removeEventListener("resize", recalc);
+  }, [listRef]);
+
+  return top;
+}
+
 export default function ChapterSectionNav({ sections }) {
-  const [open, setOpen] = useState(false);
+  const [drawerOpen, setDrawerOpen] = useState(false);
   const [activeId, setActiveId] = useState(sections?.[0]?.id ?? null);
+  const listRef = useRef(null);
+  const stickyTop = useCenteredStickyTop(listRef);
 
   useEffect(() => {
     if (!sections?.length) return undefined;
@@ -52,48 +76,74 @@ export default function ChapterSectionNav({ sections }) {
     return () => observer.disconnect();
   }, [sections]);
 
+  // lock body scroll while the mobile drawer is open
+  useEffect(() => {
+    if (!drawerOpen) return undefined;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    return () => {
+      document.body.style.overflow = prevOverflow;
+    };
+  }, [drawerOpen]);
+
   if (!sections?.length) return null;
 
   return (
     <>
-      {/* Desktop / tablet: sticky rail */}
+      {/* Desktop / tablet: stays in normal flow (correct horizontal position
+          at every breakpoint), sticky top vertically centers it below the
+          fixed header instead of clipping under it. */}
       <aside className="hidden shrink-0 lg:block lg:w-56 xl:w-64">
-        <div className="sticky top-6">
+        <div ref={listRef} className="sticky" style={{ top: `${stickyTop}px` }}>
           <SectionList sections={sections} activeId={activeId} />
         </div>
       </aside>
 
-      {/* Mobile / small tablet: collapsible */}
-      <div className="mb-6 lg:hidden">
-        <button
-          type="button"
-          onClick={() => setOpen((v) => !v)}
-          aria-expanded={open}
-          aria-controls="section-nav-mobile"
-          className="flex w-full items-center justify-between rounded-sm border border-paper-line bg-paper-100 px-4 py-2.5 font-body text-sm font-semibold text-ink-900"
-        >
-          On this page
-          <svg
-            viewBox="0 0 24 24"
-            width="16"
-            height="16"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="2"
-            className={`transition-transform ${open ? "rotate-180" : ""}`}
-          >
-            <path d="M6 9l6 6 6-6" strokeLinecap="round" strokeLinejoin="round" />
-          </svg>
-        </button>
-        {open && (
+      {/* Mobile / small tablet: slide-in drawer, opened via an edge tab */}
+      <button
+        type="button"
+        onClick={() => setDrawerOpen(true)}
+        aria-expanded={drawerOpen}
+        aria-controls="section-nav-drawer"
+        aria-label="Open on-this-page navigation"
+        className="paper-shadow fixed top-1/2 left-0 z-30 -translate-y-1/2 rounded-r-md border border-l-0 border-paper-line bg-paper-100 px-1.5 py-3 lg:hidden"
+      >
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" className="text-ink-700">
+          <path d="M9 6l6 6-6 6" strokeLinecap="round" strokeLinejoin="round" />
+        </svg>
+      </button>
+
+      {drawerOpen && (
+        <div className="fixed inset-0 z-40 lg:hidden">
+          <button
+            type="button"
+            aria-label="Close on-this-page navigation"
+            className="absolute inset-0 bg-ink-900/40"
+            onClick={() => setDrawerOpen(false)}
+          />
           <div
-            id="section-nav-mobile"
-            className="mt-2 rounded-sm border border-paper-line bg-paper-50 p-4"
+            id="section-nav-drawer"
+            className="absolute top-0 left-0 h-full w-72 max-w-[80vw] overflow-y-auto border-r border-paper-line bg-paper-50 p-5 shadow-xl"
           >
-            <SectionList sections={sections} activeId={activeId} onNavigate={() => setOpen(false)} />
+            <div className="mb-3 flex items-center justify-between">
+              <p className="font-body text-xs font-semibold uppercase tracking-wide text-sub-500">
+                Navigate
+              </p>
+              <button
+                type="button"
+                onClick={() => setDrawerOpen(false)}
+                aria-label="Close"
+                className="text-ink-700 hover:text-teal-700"
+              >
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2">
+                  <path d="M6 6l12 12M18 6L6 18" strokeLinecap="round" />
+                </svg>
+              </button>
+            </div>
+            <SectionList sections={sections} activeId={activeId} onNavigate={() => setDrawerOpen(false)} />
           </div>
-        )}
-      </div>
+        </div>
+      )}
     </>
   );
 }
