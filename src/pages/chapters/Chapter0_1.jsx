@@ -15,6 +15,7 @@ import {
   ElectronegativitySpectrumDiagram,
   PolarityGeometryDiagram,
   HydrogenBondDiagram,
+  BoilingWaterDiagram,
   LondonDispersionDiagram,
   HydrophobicClusterDiagram,
   PhScaleDiagram,
@@ -50,6 +51,11 @@ const resources = [
   {
     title: "OpenStax Chemistry 2e — 7.6 Molecular Structure and Polarity",
     url: "https://openstax.org/books/chemistry-2e/pages/7-6-molecular-structure-and-polarity",
+    type: "Textbook",
+  },
+  {
+    title: "OpenStax Chemistry 2e — 7.5 Strengths of Ionic and Covalent Bonds (bond energy table)",
+    url: "https://openstax.org/books/chemistry-2e/pages/7-5-strengths-of-ionic-and-covalent-bonds",
     type: "Textbook",
   },
   {
@@ -322,6 +328,19 @@ export default function Chapter0_1() {
           needed to act as a hydrogen-bond donor. This is why hydrogen bonding is discussed
           specifically around water, and the N–H / O–H groups in DNA bases and protein backbones —
           not around the C–H bonds that make up most of an organic skeleton.
+        </p>
+      </ConfusionNote>
+
+      <ConfusionNote title="Covalent bond vs. hydrogen bond">
+        <div className="mt-1">
+          <BoilingWaterDiagram />
+        </div>
+        <p className="mt-3">
+          Water's O–H bond is polar — but polarity isn't why it's hard to break. It's hard to
+          break because it's a <strong>covalent</strong> bond (~464 kJ/mol). The hydrogen bond{" "}
+          <em>between</em> separate molecules is a different bond, about 1/20th as strong per MIT
+          7.01SC's "molecular Velcro" framing — that's the one boiling breaks. Steam is still
+          intact <Chem>H2O</Chem>; only electrolysis breaks the covalent bond.
         </p>
       </ConfusionNote>
 

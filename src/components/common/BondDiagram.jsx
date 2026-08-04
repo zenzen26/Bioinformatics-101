@@ -182,6 +182,61 @@ export function HydrogenBondDiagram() {
   );
 }
 
+function TinyWaterMolecule({ cx, cy, scale = 1 }) {
+  const r = 8 * scale;
+  const hr = 5 * scale;
+  const d = 11 * scale;
+  return (
+    <g>
+      <line x1={cx} y1={cy} x2={cx - d} y2={cy - d * 0.7} stroke={INK} strokeWidth={1.75 * scale} />
+      <line x1={cx} y1={cy} x2={cx + d} y2={cy - d * 0.7} stroke={INK} strokeWidth={1.75 * scale} />
+      <Atom cx={cx} cy={cy} r={r} fill={AMBER} label="O" />
+      <Atom cx={cx - d} cy={cy - d * 0.7} r={hr} fill={TEAL} label="H" />
+      <Atom cx={cx + d} cy={cy - d * 0.7} r={hr} fill={TEAL} label="H" />
+    </g>
+  );
+}
+
+/** Boiling: hydrogen bonds between liquid water molecules break; the covalent
+ *  O-H bonds inside each molecule stay intact, so steam is still H2O */
+export function BoilingWaterDiagram() {
+  return (
+    <Wrapper caption="Boiling only breaks the weak hydrogen bonds between molecules (~5-10% of a covalent bond's strength) — never the strong covalent O-H bonds holding each molecule together.">
+      <svg viewBox="0 0 340 190" width="340" height="190" role="img" aria-label="Diagram showing liquid water molecules connected by hydrogen bonds on the left, and separated but still intact water molecules as steam on the right after boiling">
+        <g>
+          <TinyWaterMolecule cx={55} cy={75} />
+          <TinyWaterMolecule cx={90} cy={110} />
+          <TinyWaterMolecule cx={55} cy={145} />
+          <line x1="63" y1="80" x2="82" y2="105" stroke={ROSE} strokeWidth="1.5" strokeDasharray="3 2" />
+          <line x1="63" y1="142" x2="82" y2="120" stroke={ROSE} strokeWidth="1.5" strokeDasharray="3 2" />
+          <Label x="72" y="168" color={INK} size={11} weight="700">liquid water</Label>
+          <Label x="72" y="24" color={ROSE} size={9.5}>H-bonds hold</Label>
+          <Label x="72" y="37" color={ROSE} size={9.5}>molecules together</Label>
+        </g>
+
+        <path d="M 145 100 L 190 100" stroke={INK} strokeWidth="2" markerEnd="url(#arr-boil)" />
+        <defs>
+          <marker id="arr-boil" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L6,3 L0,6 Z" fill={INK} />
+          </marker>
+        </defs>
+        <Label x="167" y="87" color={SUB} size={9}>boil</Label>
+        <Label x="167" y="118" color={SUB} size={9}>(heat)</Label>
+
+        <g>
+          <TinyWaterMolecule cx={245} cy={65} scale={0.9} />
+          <TinyWaterMolecule cx={295} cy={90} scale={0.9} />
+          <TinyWaterMolecule cx={255} cy={130} scale={0.9} />
+          <TinyWaterMolecule cx={310} cy={145} scale={0.9} />
+          <Label x="277" y="168" color={INK} size={11} weight="700">steam</Label>
+          <Label x="277" y="24" color={TEAL} size={9.5}>still H2O —</Label>
+          <Label x="277" y="37" color={TEAL} size={9.5}>every O-H bond intact</Label>
+        </g>
+      </svg>
+    </Wrapper>
+  );
+}
+
 /** London dispersion: instantaneous dipole in one atom induces a dipole in its neighbor */
 export function LondonDispersionDiagram() {
   return (
