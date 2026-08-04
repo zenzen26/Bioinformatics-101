@@ -10,7 +10,11 @@ import QuizSection from "../../components/quiz/QuizSection";
 import ResourceList from "../../components/common/ResourceList";
 import { AtomDiagram, MoleculeDiagram, CompoundDiagram } from "../../components/common/AtomDiagram";
 import {
-  VertexChainDiagram,
+  ButaneSkeletalDiagram,
+  ButaneCondensedDiagram,
+  ButaneExpandedDiagram,
+  BondCountDiagram,
+  HeteroatomDiagram,
   BondLineStylesDiagram,
   CyclohexaneBenzeneDiagram,
   GlucoseRingDiagram,
@@ -490,36 +494,54 @@ export default function Chapter0_0() {
         encoding that omits default field values.
       </p>
 
-      <p className="mt-3 font-body text-sm leading-relaxed text-ink-700 sm:text-base">The rules:</p>
-      <ul className="mt-2 flex flex-col gap-2 font-body text-sm leading-relaxed text-ink-700 sm:text-base">
-        <li>
-          Every unlabeled <GlossaryTerm id="vertex">vertex</GlossaryTerm> (corner) or line-end is
-          a carbon atom, by default. A line that just ends implies a full −CH3 there.
-        </li>
-        <li>
-          Hydrogens attached to carbon are never drawn. Since carbon always totals 4 bonds (its{" "}
-          <GlossaryTerm id="valence">valence</GlossaryTerm>), count the lines already drawn to a
-          vertex and the rest are implied hydrogens — 2 lines drawn means 2 implied H, 1 line
-          drawn means 3 implied H (a chain end), 3 lines drawn means 1 implied H.
-        </li>
-        <li>
-          <GlossaryTerm id="heteroatom">Heteroatoms</GlossaryTerm> — anything that isn't carbon or
-          hydrogen (O, N, S, Cl, …) — are always written out explicitly, the opposite convention
-          from carbon. Hydrogens attached to a heteroatom are drawn too (an −OH is written out in
-          full, not implied).
-        </li>
-        <li>A closed polygon is a ring: a hexagon is a six-membered ring, a pentagon five-membered.</li>
-        <li>Chains are conventionally zig-zagged at roughly 120° — purely for legibility, not a rule about the actual bond angle.</li>
-      </ul>
+      <p className="mt-3 font-body text-sm leading-relaxed text-ink-700 sm:text-base">
+        Rule 1 — <strong>every unlabeled <GlossaryTerm id="vertex">vertex</GlossaryTerm> (corner)
+        or line-end is a carbon atom</strong>, by default. A line that just ends implies a full
+        −CH3 there.
+      </p>
+
+      <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-3">
+        <ButaneSkeletalDiagram />
+        <ButaneCondensedDiagram />
+        <ButaneExpandedDiagram />
+      </div>
+      <p className="mt-3 font-body text-xs text-sub-500">
+        Butane, the same molecule three ways — the skeletal zig-zag is shorthand for exactly this
+        many implied hydrogens.
+      </p>
+
+      <p className="mt-4 font-body text-sm leading-relaxed text-ink-700 sm:text-base">
+        Rule 2 — <strong>hydrogens attached to carbon are never drawn.</strong> Carbon always
+        totals 4 bonds (its <GlossaryTerm id="valence">valence</GlossaryTerm>), so count the
+        lines already drawn to a vertex and the rest are implied hydrogens. Same rule, applied to
+        three different vertices:
+      </p>
 
       <div className="mt-4">
-        <VertexChainDiagram />
+        <BondCountDiagram />
       </div>
 
       <MiniCheck
         question="In a skeletal structure, what does an unlabeled vertex represent, and how do you know how many hydrogens it has?"
         answer="An unlabeled vertex is a carbon atom. Since carbon always forms exactly 4 bonds total, count the lines already drawn to that vertex — the remaining bonds up to 4 are implied hydrogens."
       />
+
+      <p className="mt-4 font-body text-sm leading-relaxed text-ink-700 sm:text-base">
+        Rule 3 — <strong><GlossaryTerm id="heteroatom">heteroatoms</GlossaryTerm></strong> —
+        anything that isn't carbon or hydrogen (O, N, S, Cl, …) — are always written out
+        explicitly, the opposite convention from carbon. Hydrogens attached to a heteroatom are
+        drawn too, never implied:
+      </p>
+
+      <div className="mt-4">
+        <HeteroatomDiagram />
+      </div>
+
+      <p className="mt-4 font-body text-sm leading-relaxed text-ink-700 sm:text-base">
+        Two more conventions: a closed polygon is a ring (a hexagon is six-membered, a pentagon
+        five-membered), and chains are drawn as a zig-zag at roughly 120° purely for legibility —
+        not a claim about the exact bond angle.
+      </p>
 
       <h3 className="mt-8 font-heading text-lg font-bold text-ink-900 sm:text-xl">
         Line styles: single, double, triple bonds
