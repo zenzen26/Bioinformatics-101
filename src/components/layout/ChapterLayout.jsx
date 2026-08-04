@@ -1,10 +1,12 @@
 import ChapterSectionNav from "./ChapterSectionNav";
 import ChapterPrevNext from "./ChapterPrevNext";
 import { useMarkChapterVisited } from "../../hooks/useChapterProgress";
+import { useScrollToHash } from "../../hooks/useScrollToHash";
 import chapters from "../../data/chapters.json";
 
 export default function ChapterLayout({ chapterId, sections, children }) {
   useMarkChapterVisited(chapterId);
+  useScrollToHash();
 
   const published = chapters.filter((c) => c.published);
   const index = published.findIndex((c) => c.id === chapterId);
