@@ -128,6 +128,22 @@ code, kbd, samp, pre {
   z-index: -1;
 }
 
+/* Visible bullet marker for chapter-body lists (list items use flex-col
+   layout for gap spacing, not <ul> default styling, so markers need to be
+   added back explicitly here rather than per-list-item). Scoped to
+   <article> only, not nav/aside lists elsewhere in the layout. */
+article ul > li {
+  position: relative;
+  padding-left: 1.1em;
+}
+article ul > li::before {
+  content: "\2022";
+  position: absolute;
+  left: 0;
+  color: var(--color-teal-600);
+  font-weight: 700;
+}
+
 /* Torn/soft paper edge shadow used by index-card style elements */
 .paper-shadow {
   box-shadow:

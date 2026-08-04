@@ -228,19 +228,19 @@ export default function Chapter0_1() {
 
       <ul className="mt-4 flex flex-col gap-2 font-body text-sm leading-relaxed text-ink-700 sm:text-base">
         <li>
-          <strong>ΔEN below roughly 0.4</strong> —{" "}
-          <GlossaryTerm id="nonpolar-covalent-bond">nonpolar covalent</GlossaryTerm>: electrons
+          <strong>ΔEN below roughly 0.4:</strong>{" "}
+          <GlossaryTerm id="nonpolar-covalent-bond">nonpolar covalent</GlossaryTerm>. Electrons
           are shared close to equally, like <Chem>H2</Chem> (ΔEN = 0, identical atoms).
         </li>
         <li>
-          <strong>ΔEN roughly 0.4 to 1.8</strong> —{" "}
-          <GlossaryTerm id="polar-covalent-bond">polar covalent</GlossaryTerm>: electrons are
+          <strong>ΔEN roughly 0.4 to 1.8:</strong>{" "}
+          <GlossaryTerm id="polar-covalent-bond">polar covalent</GlossaryTerm>. Electrons are
           still shared, but unequally. The more electronegative atom pulls the shared pair closer,
           picking up a partial negative charge (δ−) while the other atom is left partially
-          positive (δ+) — a <GlossaryTerm id="dipole">dipole</GlossaryTerm>.
+          positive (δ+): a <GlossaryTerm id="dipole">dipole</GlossaryTerm>.
         </li>
         <li>
-          <strong>ΔEN above roughly 1.8</strong> — treated as ionic: the pull is so unequal that
+          <strong>ΔEN above roughly 1.8:</strong> treated as ionic. The pull is so unequal that
           it's more accurate to describe the electron as fully transferred rather than shared.
         </li>
       </ul>
@@ -341,16 +341,16 @@ export default function Chapter0_1() {
         </p>
         <ul className="mt-2 flex flex-col gap-1.5">
           <li>
-            <strong>O–H covalent bond</strong> (inside one molecule) — strong, ~464 kJ/mol. This
+            <strong>O–H covalent bond (inside one molecule):</strong> strong, ~464 kJ/mol. This
             is what actually holds the molecule together.
           </li>
           <li>
-            <strong>Hydrogen bond</strong> (between separate molecules) — a different, much
+            <strong>Hydrogen bond (between separate molecules):</strong> a different, much
             weaker bond, about 1/20th as strong per MIT 7.01SC's "molecular Velcro" framing. This
             is the one boiling breaks.
           </li>
           <li>
-            Steam is still intact <Chem>H2O</Chem> — only electrolysis breaks the covalent bond.
+            Steam is still intact <Chem>H2O</Chem>. Only electrolysis breaks the covalent bond.
           </li>
         </ul>
       </ConfusionNote>
@@ -362,17 +362,17 @@ export default function Chapter0_1() {
       </p>
       <ul className="mt-3 flex flex-col gap-2 font-body text-sm leading-relaxed text-ink-700 sm:text-base">
         <li>
-          <strong>Water</strong> — hydrogen bonds between water molecules are the mechanism behind
+          <strong>Water:</strong> hydrogen bonds between water molecules are the mechanism behind
           nearly every property covered in{" "}
           <SectionLink to="0-1-6-water">0.1.6</SectionLink> below.
         </li>
         <li>
-          <strong>DNA base pairing</strong> — adenine and thymine form 2 hydrogen bonds; guanine
+          <strong>DNA base pairing:</strong> adenine and thymine form 2 hydrogen bonds; guanine
           and cytosine form 3. More hydrogen bonds means a stronger, more thermally stable pairing
           (returns in Chapter 1.3, Nucleic Acids).
         </li>
         <li>
-          <strong>Protein backbone structure</strong> — the alpha helix and beta sheet, two of
+          <strong>Protein backbone structure:</strong> the alpha helix and beta sheet, two of
           the most common folded shapes in proteins, are both held together by a repeating pattern
           of hydrogen bonds along the protein backbone (returns in Chapter 1.2, Protein Structure).
         </li>
@@ -478,14 +478,14 @@ export default function Chapter0_1() {
       </p>
       <ul className="mt-3 flex flex-col gap-2 font-body text-sm leading-relaxed text-ink-700 sm:text-base">
         <li>
-          <strong>Phospholipid bilayers</strong> (Chapter 1.6, Cell membranes) — a phospholipid is{" "}
-          <GlossaryTerm id="amphipathic">amphipathic</GlossaryTerm>: a hydrophilic phosphate head
+          <strong>Phospholipid bilayers (Chapter 1.6, Cell membranes):</strong> a phospholipid is{" "}
+          <GlossaryTerm id="amphipathic">amphipathic</GlossaryTerm>, a hydrophilic phosphate head
           and hydrophobic fatty-acid tails in the same molecule. In water, phospholipids
           spontaneously arrange into a bilayer with heads facing outward toward water and tails
-          packed away from it — the structural basis of every cell membrane.
+          packed away from it: the structural basis of every cell membrane.
         </li>
         <li>
-          <strong>Protein folding</strong> (Chapter 1.2, Protein structure) — nonpolar amino acid
+          <strong>Protein folding (Chapter 1.2, Protein structure):</strong> nonpolar amino acid
           side chains tend to bury themselves in a protein's interior, away from the surrounding
           water, while polar and charged side chains stay on the surface. This is one of the main
           forces driving a protein into its final folded 3D shape.
@@ -554,8 +554,8 @@ export default function Chapter0_1() {
 
       <ul className="mt-4 flex flex-col gap-1.5 font-body text-sm leading-relaxed text-ink-700 sm:text-base">
         <li>
-          <strong>Most substances</strong> get <em>denser</em> when they freeze — lower kinetic
-          energy lets molecules pack closer together.
+          <strong>Most substances</strong> get <em>denser</em> when they freeze, since lower
+          kinetic energy lets molecules pack closer together.
         </li>
         <li>
           <strong>Water does the opposite</strong>: freezing locks hydrogen bonds into a fixed,

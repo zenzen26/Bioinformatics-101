@@ -100,18 +100,18 @@ export default function Chapter0_0() {
       </p>
       <ul className="mt-3 flex flex-col gap-2 font-body text-sm leading-relaxed text-ink-700 sm:text-base">
         <li>
-          <GlossaryTerm id="atom">Atom</GlossaryTerm> — the smallest unit of a single{" "}
-          <GlossaryTerm id="element">element</GlossaryTerm>: a nucleus of protons and neutrons,
+          <GlossaryTerm id="atom">Atom</GlossaryTerm>: the smallest unit of a single{" "}
+          <GlossaryTerm id="element">element</GlossaryTerm>, a nucleus of protons and neutrons,
           surrounded by electrons. One carbon atom, one oxygen atom.
         </li>
         <li>
-          <GlossaryTerm id="molecule">Molecule</GlossaryTerm> — two or more atoms bonded together,
+          <GlossaryTerm id="molecule">Molecule</GlossaryTerm>: two or more atoms bonded together,
           acting as one unit. Can be the same element (<Chem>O2</Chem>, two oxygen atoms bonded)
           or different elements.
         </li>
         <li>
-          <GlossaryTerm id="compound">Compound</GlossaryTerm> — a molecule (or, for ionic
-          substances, a repeating structure — see <SectionLink to="0-0-2-formulas">0.0.2</SectionLink>) made of two or more{" "}
+          <GlossaryTerm id="compound">Compound</GlossaryTerm>: a molecule (or, for ionic
+          substances, a repeating structure, see <SectionLink to="0-0-2-formulas">0.0.2</SectionLink>) made of two or more{" "}
           <em>different</em> elements in a fixed ratio. Every compound is a molecule, but not
           every molecule is a compound: <Chem>O2</Chem> is a molecule but not a compound (only one
           element); <Chem>H2O</Chem> is both (two different elements bonded).
@@ -167,16 +167,16 @@ export default function Chapter0_0() {
       </p>
       <ul className="mt-3 flex flex-col gap-2 font-body text-sm leading-relaxed text-ink-700 sm:text-base">
         <li>
-          <GlossaryTerm id="atomic-number">Atomic number</GlossaryTerm> — the count of protons in
+          <GlossaryTerm id="atomic-number">Atomic number</GlossaryTerm>: the count of protons in
           the nucleus. Same atomic number = same element, always. Change only the neutron count
           and you get a different <GlossaryTerm id="isotope">isotope</GlossaryTerm> of the same
           element.
         </li>
         <li>
-          <GlossaryTerm id="element-symbol">Element symbol</GlossaryTerm> — a one- or two-letter
+          <GlossaryTerm id="element-symbol">Element symbol</GlossaryTerm>: a one- or two-letter
           code used identically in every language, like a currency code. Some come from Latin,
           not English: sodium is <strong>Na</strong> (<em>natrium</em>), potassium is{" "}
-          <strong>K</strong> (<em>kalium</em>) — the most common source of confusion here.
+          <strong>K</strong> (<em>kalium</em>), the most common source of confusion here.
         </li>
       </ul>
 
@@ -252,9 +252,9 @@ export default function Chapter0_0() {
           <text x="150" y="135" textAnchor="middle" fontSize="10" fontFamily="Inter, sans-serif" fill="#5b6672" opacity="0.6">(unused)</text>
         </svg>
         <ul className="flex flex-col gap-1.5 font-body text-sm text-ink-700">
-          <li><strong className="text-teal-700">Top-left</strong> — mass number (protons + neutrons)</li>
-          <li><strong className="text-amber-600">Top-right</strong> — charge, only written for ions</li>
-          <li><strong className="text-incorrect-700">Bottom-left</strong> — atomic number (protons only)</li>
+          <li><strong className="text-teal-700">Top-left:</strong> mass number (protons + neutrons)</li>
+          <li><strong className="text-amber-600">Top-right:</strong> charge, only written for ions</li>
+          <li><strong className="text-incorrect-700">Bottom-left:</strong> atomic number (protons only)</li>
         </ul>
       </div>
 
@@ -265,15 +265,15 @@ export default function Chapter0_0() {
         </p>
         <ul className="mt-3 flex flex-col gap-2">
           <li>
-            <strong>Atomic notation (the corners, above)</strong> — describes the internal
-            anatomy of <em>one atom in isolation</em>: its protons (atomic number), total mass
+            <strong>Atomic notation (the corners, above):</strong> describes the internal
+            anatomy of <em>one atom in isolation</em>, its protons (atomic number), total mass
             (protons + neutrons), and charge.
           </li>
           <li>
             <strong>Chemical formulas</strong> (like <Chem>H2O</Chem> or <Chem>CO2</Chem>,{" "}
-            <SectionLink to="0-0-2-formulas">0.0.2</SectionLink> next) — describe a{" "}
-            <em>molecule</em>: multiple bonded atoms. A coefficient in front counts whole
-            molecules; a subscript after a symbol counts atoms of that element inside one
+            <SectionLink to="0-0-2-formulas">0.0.2</SectionLink> next):{" "}
+            <em>molecule</em> notation. Multiple bonded atoms; a coefficient in front counts whole
+            molecules, a subscript after a symbol counts atoms of that element inside one
             molecule.
           </li>
         </ul>
@@ -539,10 +539,10 @@ export default function Chapter0_0() {
       />
 
       <p className="mt-4 font-body text-sm leading-relaxed text-ink-700 sm:text-base">
-        Rule 3 — <strong><GlossaryTerm id="heteroatom">heteroatoms</GlossaryTerm></strong> —
-        anything that isn't carbon or hydrogen (O, N, S, Cl, …) — are always written out
-        explicitly, the opposite convention from carbon. Hydrogens attached to a heteroatom are
-        drawn too, never implied:
+        Rule 3, <strong><GlossaryTerm id="heteroatom">heteroatoms</GlossaryTerm></strong>: anything
+        that isn't carbon or hydrogen (O, N, S, Cl, …) is always written out explicitly, the
+        opposite convention from carbon. Hydrogens attached to a heteroatom are drawn too, never
+        implied:
       </p>
 
       <div className="mt-4">
@@ -562,9 +562,9 @@ export default function Chapter0_0() {
         The number of parallel lines between two atoms is the bond count, not a stylistic choice:
       </p>
       <ul className="mt-2 flex flex-col gap-1.5 font-body text-sm leading-relaxed text-ink-700 sm:text-base">
-        <li><strong>One line</strong> — a single bond, one shared electron pair. The default; most bonds are this.</li>
-        <li><strong>Two parallel lines</strong> — a double bond, two shared electron pairs. Restricts rotation around that bond, unlike a single bond.</li>
-        <li><strong>Three parallel lines</strong> — a triple bond, three shared electron pairs. Rare in core biomolecules (amino acids, sugars, lipids, nucleotides don't have them) — you'll mostly just need to recognize it on sight.</li>
+        <li><strong>One line:</strong> a single bond, one shared electron pair. The default; most bonds are this.</li>
+        <li><strong>Two parallel lines:</strong> a double bond, two shared electron pairs. Restricts rotation around that bond, unlike a single bond.</li>
+        <li><strong>Three parallel lines:</strong> a triple bond, three shared electron pairs. Rare in core biomolecules (amino acids, sugars, lipids, nucleotides don't have them); you'll mostly just need to recognize it on sight.</li>
       </ul>
 
       <div className="mt-4">
@@ -583,7 +583,7 @@ export default function Chapter0_0() {
 
       <div className="paper-shadow my-6 rounded-sm border border-paper-line bg-paper-50 p-5">
         <p className="font-body text-xs font-semibold uppercase tracking-wide text-teal-700">
-          The hexagon gotcha — cyclohexane vs. benzene
+          The hexagon gotcha: cyclohexane vs. benzene
         </p>
         <p className="mt-2 font-body text-sm leading-relaxed text-ink-700">
           Both are drawn as a plain hexagon, and beginners conflate them on sight. The difference
@@ -591,12 +591,12 @@ export default function Chapter0_0() {
         </p>
         <ul className="mt-2 flex flex-col gap-1.5 font-body text-sm leading-relaxed text-ink-700">
           <li>
-            <GlossaryTerm id="cyclohexane">Cyclohexane</GlossaryTerm> — a hexagon of all single
+            <GlossaryTerm id="cyclohexane">Cyclohexane</GlossaryTerm>: a hexagon of all single
             bonds. Every vertex has 2 ring bonds drawn, so each carbon gets 2 implied hydrogens:
             6 C + 12 H = <Chem>C6H12</Chem>.
           </li>
           <li>
-            <GlossaryTerm id="benzene">Benzene</GlossaryTerm> — the same hexagon, but with
+            <GlossaryTerm id="benzene">Benzene</GlossaryTerm>: the same hexagon, but with
             alternating double bonds (an <GlossaryTerm id="aromatic-ring">aromatic ring</GlossaryTerm>).
             Every carbon now has 3 bonds used within the ring, leaving only 1 implied hydrogen: 6
             C + 6 H = <Chem>C6H6</Chem>.
