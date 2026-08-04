@@ -4,10 +4,18 @@ import MiniCheck from "../../components/quiz/MiniCheck";
 import Callout from "../../components/common/Callout";
 import ConfusionNote from "../../components/common/ConfusionNote";
 import Chem from "../../components/common/Chem";
+import SectionLink from "../../components/common/SectionLink";
 import FlashcardDeck from "../../components/flashcards/FlashcardDeck";
 import QuizSection from "../../components/quiz/QuizSection";
 import ResourceList from "../../components/common/ResourceList";
 import { AtomDiagram, MoleculeDiagram, CompoundDiagram } from "../../components/common/AtomDiagram";
+import {
+  VertexChainDiagram,
+  BondLineStylesDiagram,
+  CyclohexaneBenzeneDiagram,
+  GlucoseRingDiagram,
+  WedgeDashDiagram,
+} from "../../components/common/SkeletalDiagram";
 import flashcardData from "../../data/flashcards/0-0-absolute-basics.json";
 import quizData from "../../data/quizzes/0-0-absolute-basics.json";
 
@@ -18,6 +26,10 @@ export const sections = [
   { id: "0-0-2-formulas", label: "0.0.2 Reading chemical formulas" },
   { id: "0-0-3-equations", label: "0.0.3 Equations & balancing" },
   { id: "0-0-4-skeletal", label: "0.0.4 Skeletal structure notation" },
+  { id: "0-0-4a-wedge-dash", label: "0.0.4a Wedge & dash (3D) notation" },
+  { id: "0-0-flashcards", label: "Flashcards" },
+  { id: "0-0-quiz", label: "Check your understanding" },
+  { id: "0-0-resources", label: "Resources & references" },
 ];
 
 const resources = [
@@ -88,7 +100,7 @@ export default function Chapter0_0() {
         </li>
         <li>
           <GlossaryTerm id="compound">Compound</GlossaryTerm> — a molecule (or, for ionic
-          substances, a repeating structure — see 0.0.2) made of two or more{" "}
+          substances, a repeating structure — see <SectionLink to="0-0-2-formulas">0.0.2</SectionLink>) made of two or more{" "}
           <em>different</em> elements in a fixed ratio. Every compound is a molecule, but not
           every molecule is a compound: <Chem>O2</Chem> is a molecule but not a compound (only one
           element); <Chem>H2O</Chem> is both (two different elements bonded).
@@ -169,7 +181,8 @@ export default function Chapter0_0() {
       <p className="font-body text-sm leading-relaxed text-ink-700 sm:text-base">
         A handful of other elements matter as <GlossaryTerm id="ion">ions</GlossaryTerm> — atoms
         that lost or gained electrons and carry a charge, written as a true superscript in the
-        top-right position (see 0.0.1a below). Losing electrons gives a positive{" "}
+        top-right position (see <SectionLink to="0-0-1a-reading-notation">0.0.1a</SectionLink>{" "}
+        below). Losing electrons gives a positive{" "}
         <GlossaryTerm id="cation">cation</GlossaryTerm> (Na<sup>+</sup>, K<sup>+</sup>,
         Ca<sup>2+</sup>); gaining electrons gives a negative{" "}
         <GlossaryTerm id="anion">anion</GlossaryTerm> (Cl<sup>−</sup>).
@@ -184,7 +197,8 @@ export default function Chapter0_0() {
       <Callout title="Why carbon specifically?">
         Carbon (atomic number 6) forms four stable bonds at once and links to itself in long
         chains and rings — the reason organic chemistry, and therefore biology, is built on
-        carbon. Same "always 4 bonds" rule returns in 0.0.4 for skeletal structures.
+        carbon. Same "always 4 bonds" rule returns in{" "}
+        <SectionLink to="0-0-4-skeletal">0.0.4</SectionLink> for skeletal structures.
       </Callout>
 
       <MiniCheck
@@ -225,7 +239,8 @@ export default function Chapter0_0() {
       </div>
 
       <p className="font-body text-sm leading-relaxed text-ink-700 sm:text-base">
-        This four-corner layout is completely separate from formula notation (0.0.2). A number
+        This four-corner layout is completely separate from formula notation (
+        <SectionLink to="0-0-2-formulas">0.0.2</SectionLink>). A number
         written <em>in front of</em> a symbol (coefficient) or <em>after</em> a symbol as a small
         subscript (atom count in a formula) is neither a mass number, a charge, nor an atomic
         number — it's a count of atoms or molecules, and carbon's atomic number stays 6 no matter
@@ -344,7 +359,7 @@ export default function Chapter0_0() {
         </li>
         <li>
           <Chem>C6H12O6</Chem> — 6 carbon + 12 hydrogen + 6 oxygen = glucose, 24 atoms total
-          (returns in 0.0.3)
+          (returns in <SectionLink to="0-0-3-equations">0.0.3</SectionLink>)
         </li>
         <li>
           <Chem>CO2</Chem> — 1 carbon + 2 oxygen = carbon dioxide
@@ -447,8 +462,9 @@ export default function Chapter0_0() {
           <li>Check: both sides have 6 C, 12 H, 18 O. Balanced.</li>
         </ol>
         <p className="mt-3 font-body text-sm leading-relaxed text-ink-700">
-          The glucose formula from 0.0.2 shows up here as a product. Light energy drives the
-          reaction but isn't a mass-bearing reactant, so it's noted separately.
+          The glucose formula from <SectionLink to="0-0-2-formulas">0.0.2</SectionLink> shows up
+          here as a product. Light energy drives the reaction but isn't a mass-bearing reactant,
+          so it's noted separately.
         </p>
       </div>
 
@@ -478,9 +494,8 @@ export default function Chapter0_0() {
       <ul className="mt-2 flex flex-col gap-2 font-body text-sm leading-relaxed text-ink-700 sm:text-base">
         <li>
           Every unlabeled <GlossaryTerm id="vertex">vertex</GlossaryTerm> (corner) or line-end is
-          a carbon atom, by default.
+          a carbon atom, by default. A line that just ends implies a full −CH3 there.
         </li>
-        <li>Every line is one covalent bond; two parallel lines are a double bond.</li>
         <li>
           Hydrogens attached to carbon are never drawn. Since carbon always totals 4 bonds (its{" "}
           <GlossaryTerm id="valence">valence</GlossaryTerm>), count the lines already drawn to a
@@ -494,7 +509,43 @@ export default function Chapter0_0() {
           full, not implied).
         </li>
         <li>A closed polygon is a ring: a hexagon is a six-membered ring, a pentagon five-membered.</li>
+        <li>Chains are conventionally zig-zagged at roughly 120° — purely for legibility, not a rule about the actual bond angle.</li>
       </ul>
+
+      <div className="mt-4">
+        <VertexChainDiagram />
+      </div>
+
+      <MiniCheck
+        question="In a skeletal structure, what does an unlabeled vertex represent, and how do you know how many hydrogens it has?"
+        answer="An unlabeled vertex is a carbon atom. Since carbon always forms exactly 4 bonds total, count the lines already drawn to that vertex — the remaining bonds up to 4 are implied hydrogens."
+      />
+
+      <h3 className="mt-8 font-heading text-lg font-bold text-ink-900 sm:text-xl">
+        Line styles: single, double, triple bonds
+      </h3>
+      <p className="mt-3 font-body text-sm leading-relaxed text-ink-700 sm:text-base">
+        The number of parallel lines between two atoms is the bond count, not a stylistic choice:
+      </p>
+      <ul className="mt-2 flex flex-col gap-1.5 font-body text-sm leading-relaxed text-ink-700 sm:text-base">
+        <li><strong>One line</strong> — a single bond, one shared electron pair. The default; most bonds are this.</li>
+        <li><strong>Two parallel lines</strong> — a double bond, two shared electron pairs. Restricts rotation around that bond, unlike a single bond.</li>
+        <li><strong>Three parallel lines</strong> — a triple bond, three shared electron pairs. Rare in core biomolecules (amino acids, sugars, lipids, nucleotides don't have them) — you'll mostly just need to recognize it on sight.</li>
+      </ul>
+
+      <div className="mt-4">
+        <BondLineStylesDiagram />
+      </div>
+
+      <ConfusionNote title="A thicker line is not a stronger bond">
+        <p>
+          Line count = bond count. Line thickness carries no chemical meaning by itself — a bold
+          (but not tapered) line is sometimes used just to suggest "this part of the molecule is
+          nearer the viewer" in a 3D perspective drawing, nothing about bond strength. Only a
+          properly tapered wedge (<SectionLink to="0-0-4a-wedge-dash">0.0.4a</SectionLink>, next)
+          encodes real spatial information.
+        </p>
+      </ConfusionNote>
 
       <div className="paper-shadow my-6 rounded-sm border border-paper-line bg-paper-50 p-5">
         <p className="font-body text-xs font-semibold uppercase tracking-wide text-teal-700">
@@ -519,25 +570,94 @@ export default function Chapter0_0() {
         </ul>
         <p className="mt-2 font-body text-sm leading-relaxed text-ink-700">
           Same shape, different molecule — always check for double bonds before assuming a
-          hexagon's formula.
+          hexagon's formula. Benzene is sometimes drawn instead as a hexagon with a circle inside
+          — more chemically accurate (all six C–C bonds are actually identical, not truly
+          alternating single/double), but the alternating-line version stays common because it's
+          easier to use when tracking individual bonds in a reaction. You'll see both.
         </p>
       </div>
 
-      <p className="font-body text-sm leading-relaxed text-ink-700 sm:text-base">
+      <div className="mt-4">
+        <CyclohexaneBenzeneDiagram />
+      </div>
+
+      <p className="mt-4 font-body text-sm leading-relaxed text-ink-700 sm:text-base">
         A "hexagon" is not automatically 6 carbons. Glucose's ring form has{" "}
         <em>one vertex explicitly labeled O</em> — 5 carbons + 1 oxygen, with several −OH groups
         branching off. One size smaller (a pentagon with one O vertex) is ribose and deoxyribose —
         the sugars in RNA and DNA. Always check every vertex for a label.
       </p>
 
+      <div className="mt-4">
+        <GlucoseRingDiagram />
+      </div>
+
+      {/* 0.0.4a — wedge/dash */}
+      <h2 id="0-0-4a-wedge-dash" className="mt-10 scroll-mt-24 font-heading text-xl font-bold text-ink-900 sm:text-2xl">
+        0.0.4a — Wedge &amp; dash: showing 3D shape
+      </h2>
+      <p className="mt-3 font-body text-sm leading-relaxed text-ink-700 sm:text-base">
+        Everything so far is flat — the molecule as drawn on the page. But atoms bonded to a
+        carbon actually point out into 3D space, and sometimes that 3D arrangement matters. Two
+        more line styles show this:
+      </p>
+      <ul className="mt-2 flex flex-col gap-1.5 font-body text-sm leading-relaxed text-ink-700 sm:text-base">
+        <li>
+          <GlossaryTerm id="wedge-bond">Solid wedge</GlossaryTerm> (a filled triangle, narrow end
+          at the atom, wide end at the substituent) — that bond points{" "}
+          <strong>toward the viewer</strong>, out of the page.
+        </li>
+        <li>
+          <GlossaryTerm id="hashed-wedge">Hashed wedge</GlossaryTerm> (short parallel bars, same
+          narrow-to-wide taper) — that bond points{" "}
+          <strong>away from the viewer</strong>, behind the page.
+        </li>
+        <li>Plain lines stay in the page's plane — neither toward nor away.</li>
+      </ul>
+
+      <div className="mt-4">
+        <WedgeDashDiagram />
+      </div>
+
+      <ConfusionNote title="A plain dashed line is not the same as a hashed wedge">
+        <p>
+          A single dashed line (no taper, no hash marks) conventionally means something else
+          entirely — a partial or breaking bond in a reaction mechanism. The 3D "pointing away"
+          bond is specifically the tapered <em>hashed wedge</em> (multiple short parallel bars
+          getting shorter toward the atom). They look similar at a glance but are not
+          interchangeable.
+        </p>
+      </ConfusionNote>
+
+      <Callout title="Why this notation matters in biology">
+        <p>
+          A <GlossaryTerm id="stereocenter">stereocenter</GlossaryTerm> is an atom (usually
+          carbon) bonded to four different groups, where swapping two of them creates a distinct{" "}
+          <GlossaryTerm id="chirality">chiral</GlossaryTerm> mirror-image molecule — same
+          connectivity, same formula, different 3D arrangement. Wedge/dash is the only way to show
+          which mirror-image version is meant.
+        </p>
+        <p className="mt-2">
+          This isn't a minor detail: proteins are built almost exclusively from L-amino acids, not
+          their D mirror image, because the enzymes that build and use them are themselves chiral
+          and only fit one version — like a right hand fitting a right-handed glove. Later,
+          glucose's ring form has a similar fork: its −OH at one specific carbon can point "down"
+          (<GlossaryTerm id="alpha-anomer">α</GlossaryTerm>) or "up" (
+          <GlossaryTerm id="beta-anomer">β</GlossaryTerm>). That single wedge/dash difference is
+          the entire structural distinction between starch (built from α-linked glucose, which
+          human digestive enzymes can break down) and cellulose (β-linked, which we mostly can't)
+          — same sugar, same formula, one flipped bond, completely different outcome.
+        </p>
+      </Callout>
+
       <MiniCheck
-        question="In a skeletal structure, what does an unlabeled vertex represent, and how do you know how many hydrogens it has?"
-        answer="An unlabeled vertex is a carbon atom. Since carbon always forms exactly 4 bonds total, count the lines already drawn to that vertex — the remaining bonds up to 4 are implied hydrogens."
+        question="Two molecules have identical skeletal formulas and connectivity, but one bond is drawn as a solid wedge in one and a hashed wedge in the other. Are they the same molecule?"
+        answer="Not necessarily — they may be mirror-image stereoisomers (like L- vs D-amino acids). Same atoms, same connections, but a different 3D arrangement at that one bond, which can make them behave completely differently biologically even though a flat skeletal formula alone wouldn't show any difference."
       />
 
-      <FlashcardDeck cards={flashcardData.cards} />
-      <QuizSection questions={quizData.questions} />
-      <ResourceList resources={resources} />
+      <FlashcardDeck id="0-0-flashcards" cards={flashcardData.cards} />
+      <QuizSection id="0-0-quiz" questions={quizData.questions} />
+      <ResourceList id="0-0-resources" resources={resources} />
     </ChapterLayout>
   );
 }

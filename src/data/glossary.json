@@ -143,5 +143,35 @@
     "id": "benzene",
     "term": "Benzene",
     "shortDefinition": "A six-membered aromatic ring of carbons with alternating double bonds (formula C6H6), the prototypical aromatic ring found throughout biochemistry."
+  },
+  {
+    "id": "wedge-bond",
+    "term": "Wedge bond",
+    "shortDefinition": "A solid, filled-triangle bond (narrow at the atom, wide at the substituent) showing that bond points toward the viewer, out of the page."
+  },
+  {
+    "id": "hashed-wedge",
+    "term": "Hashed wedge",
+    "shortDefinition": "A bond drawn as short parallel bars, tapering the same way as a solid wedge, showing that bond points away from the viewer, behind the page."
+  },
+  {
+    "id": "stereocenter",
+    "term": "Stereocenter",
+    "shortDefinition": "An atom, usually carbon, bonded to four different groups, where swapping two of them produces a distinct mirror-image molecule."
+  },
+  {
+    "id": "chirality",
+    "term": "Chirality",
+    "shortDefinition": "The property of a molecule having a non-superimposable mirror image, the way a left hand and right hand are mirror images but can't be perfectly overlaid."
+  },
+  {
+    "id": "alpha-anomer",
+    "term": "Alpha (α) anomer",
+    "shortDefinition": "One of two ring forms a sugar like glucose can take, distinguished by which way the -OH group points at one specific ring carbon; the linkage found in starch."
+  },
+  {
+    "id": "beta-anomer",
+    "term": "Beta (β) anomer",
+    "shortDefinition": "The other ring form a sugar like glucose can take, with the -OH at that same carbon pointing the opposite way from the alpha anomer; the linkage found in cellulose."
   }
 ]
