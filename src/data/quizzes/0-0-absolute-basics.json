@@ -62,6 +62,42 @@
       ],
       "correctIndex": 1,
       "explanation": "A subscript defines a specific substance's composition (e.g. {{H2O}} vs. a hypothetical {{H4O2}} would be a different molecule entirely). Only coefficients — which scale whole molecules — should be adjusted when balancing."
+    },
+    {
+      "id": "0-0-q7",
+      "question": "Nitrogen-15 has 7 protons and 8 neutrons. Written in four-corner notation as {{15}}N, where does the '15' sit, and what does it represent?",
+      "options": [
+        "Bottom-left; it's the atomic number",
+        "Top-left; it's the mass number (protons + neutrons)",
+        "Top-right; it's the ion charge",
+        "Bottom-right; it has no standard meaning"
+      ],
+      "correctIndex": 1,
+      "explanation": "15 is the mass number (7 protons + 8 neutrons = 15), written top-left. Nitrogen's atomic number is always 7, written bottom-left, regardless of which isotope it is."
+    },
+    {
+      "id": "0-0-q8",
+      "question": "A skeletal structure shows three parallel lines between two carbon vertices. What does this represent, and what does it tell you about the geometry there?",
+      "options": [
+        "A triple bond; the two carbons and their remaining attachments are linear (180°), not zig-zagged",
+        "Three separate single bonds between the same two atoms",
+        "An error — skeletal structures never use more than two lines",
+        "A triple bond; the geometry is identical to a single bond"
+      ],
+      "correctIndex": 0,
+      "explanation": "Three parallel lines mean a triple bond (three shared electron pairs), which forces sp hybridization and a straight, 180° geometry at that segment — unlike the bent zig-zag used for single-bonded chains."
+    },
+    {
+      "id": "0-0-q9",
+      "question": "A diagram shows a plain dashed line (not tapered, no hash marks) between two atoms in a reaction mechanism. What does this most likely mean?",
+      "options": [
+        "A bond pointing away from the viewer (same as a hashed wedge)",
+        "A partial or breaking bond in the reaction, not 3D stereochemistry",
+        "A double bond drawn in an unusual style",
+        "An ionic bond specifically"
+      ],
+      "correctIndex": 1,
+      "explanation": "A plain (untapered) dashed line conventionally shows a partial or breaking bond in a mechanism — it's a different notation from the tapered hashed wedge used to show a bond going back in 3D space. The two look similar but are not interchangeable."
     }
   ]
 }

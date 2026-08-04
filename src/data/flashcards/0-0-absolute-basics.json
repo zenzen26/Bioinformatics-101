@@ -50,6 +50,26 @@
       "id": "0-0-fc-10",
       "front": "Are all heteroatoms treated the same way as carbon in a skeletal structure?",
       "back": "No — heteroatoms (any atom that isn't carbon or hydrogen, like O, N, S) are always written out explicitly, and any hydrogens attached to them are also drawn, unlike the implied hydrogens on carbon."
+    },
+    {
+      "id": "0-0-fc-11",
+      "front": "In {{12}}C6, where do the mass number and the atomic number go?",
+      "back": "Mass number (protons + neutrons) goes top-left. Atomic number (protons only) goes bottom-left. Same left column, stacked — top for mass, bottom for atomic number."
+    },
+    {
+      "id": "0-0-fc-12",
+      "front": "How many parallel lines represent a triple bond in a skeletal structure, and how common are triple bonds in core biomolecules?",
+      "back": "Three parallel lines. Triple bonds are rare in amino acids, sugars, lipids, and nucleotides — you mostly just need to recognize one on sight, not work with them often."
+    },
+    {
+      "id": "0-0-fc-13",
+      "front": "What's the difference between a solid wedge bond and a hashed wedge bond?",
+      "back": "A solid (filled) wedge means that bond points toward the viewer, out of the page. A hashed wedge (short parallel bars) means it points away from the viewer, behind the page. Both taper narrow-to-wide starting at the atom."
+    },
+    {
+      "id": "0-0-fc-14",
+      "front": "Why do L-amino acids and D-amino acids matter even though they have the same skeletal formula?",
+      "back": "They're mirror-image stereoisomers — same atoms, same connectivity, different 3D arrangement at one carbon, only distinguishable with wedge/dash notation. Proteins are built almost exclusively from L-amino acids because the enzymes that build them are chiral and only fit one version."
     }
   ]
 }
