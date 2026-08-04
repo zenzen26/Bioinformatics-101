@@ -203,41 +203,56 @@ export default function Chapter0_0() {
         0.0.1a — Reading atomic notation: what each position means
       </h2>
       <p className="mt-3 font-body text-sm leading-relaxed text-ink-700 sm:text-base">
-        Chemists sometimes write up to four numbers around an element symbol, arranged in
+        Chemists sometimes write up to three numbers around an element symbol, arranged in
         corners. Each corner has a fixed, unrelated meaning:
       </p>
 
       <div className="paper-shadow my-6 flex flex-col items-center gap-4 rounded-sm border border-paper-line bg-paper-50 p-6 sm:flex-row sm:justify-center sm:gap-10">
-        <svg viewBox="0 0 220 160" width="220" height="160" role="img" aria-label="Diagram showing mass number top-left, charge top-right, atomic number bottom-left, around a carbon symbol">
-          <text x="110" y="85" textAnchor="middle" fontSize="46" fontFamily="'JetBrains Mono', monospace" fontWeight="700" fill="#27303a">C</text>
+        <svg viewBox="0 0 220 170" width="220" height="170" role="img" aria-label="Diagram showing mass number top-left, charge top-right, and atomic number bottom-left, around a carbon symbol">
+          <text x="110" y="90" textAnchor="middle" fontSize="46" fontFamily="'JetBrains Mono', monospace" fontWeight="700" fill="#27303a">C</text>
 
-          <text x="70" y="45" textAnchor="middle" fontSize="20" fontFamily="'JetBrains Mono', monospace" fontWeight="700" fill="#0f766e">12</text>
-          <text x="70" y="25" textAnchor="middle" fontSize="10" fontFamily="Inter, sans-serif" fill="#5b6672">mass number</text>
+          <text x="70" y="50" textAnchor="middle" fontSize="20" fontFamily="'JetBrains Mono', monospace" fontWeight="700" fill="#0f766e">12</text>
+          <text x="70" y="28" textAnchor="middle" fontSize="10" fontFamily="Inter, sans-serif" fill="#5b6672">mass number</text>
 
-          <text x="150" y="45" textAnchor="middle" fontSize="20" fontFamily="'JetBrains Mono', monospace" fontWeight="700" fill="#d97706">4+</text>
-          <text x="150" y="25" textAnchor="middle" fontSize="10" fontFamily="Inter, sans-serif" fill="#5b6672">charge (ions only)</text>
+          <text x="150" y="50" textAnchor="middle" fontSize="20" fontFamily="'JetBrains Mono', monospace" fontWeight="700" fill="#d97706">4+</text>
+          <text x="150" y="28" textAnchor="middle" fontSize="10" fontFamily="Inter, sans-serif" fill="#5b6672">charge (ions only)</text>
 
-          <text x="70" y="130" textAnchor="middle" fontSize="20" fontFamily="'JetBrains Mono', monospace" fontWeight="700" fill="#be123c">6</text>
-          <text x="70" y="148" textAnchor="middle" fontSize="10" fontFamily="Inter, sans-serif" fill="#5b6672">atomic number</text>
+          <text x="70" y="135" textAnchor="middle" fontSize="20" fontFamily="'JetBrains Mono', monospace" fontWeight="700" fill="#be123c">6</text>
+          <text x="70" y="153" textAnchor="middle" fontSize="10" fontFamily="Inter, sans-serif" fill="#5b6672">atomic number</text>
 
-          <text x="150" y="130" textAnchor="middle" fontSize="10" fontFamily="Inter, sans-serif" fill="#5b6672" opacity="0.6">(unused)</text>
+          <text x="150" y="135" textAnchor="middle" fontSize="10" fontFamily="Inter, sans-serif" fill="#5b6672" opacity="0.6">(unused)</text>
         </svg>
         <ul className="flex flex-col gap-1.5 font-body text-sm text-ink-700">
           <li><strong className="text-teal-700">Top-left</strong> — mass number (protons + neutrons)</li>
           <li><strong className="text-amber-600">Top-right</strong> — charge, only written for ions</li>
           <li><strong className="text-incorrect-700">Bottom-left</strong> — atomic number (protons only)</li>
-          <li><strong>Bottom-right</strong> — not standard notation; usually unused</li>
         </ul>
       </div>
 
-      <p className="font-body text-sm leading-relaxed text-ink-700 sm:text-base">
-        This four-corner layout is completely separate from formula notation (
-        <SectionLink to="0-0-2-formulas">0.0.2</SectionLink>). A number
-        written <em>in front of</em> a symbol (coefficient) or <em>after</em> a symbol as a small
-        subscript (atom count in a formula) is neither a mass number, a charge, nor an atomic
-        number — it's a count of atoms or molecules, and carbon's atomic number stays 6 no matter
-        what.
-      </p>
+      <ConfusionNote title="Atomic notation and chemical formulas are completely different systems">
+        <p>
+          They share the same visual trick — a small number near a letter — but describe
+          different things and are never interchangeable:
+        </p>
+        <ul className="mt-3 flex flex-col gap-2">
+          <li>
+            <strong>Atomic notation (the corners, above)</strong> — describes the internal
+            anatomy of <em>one atom in isolation</em>: its protons (atomic number), total mass
+            (protons + neutrons), and charge.
+          </li>
+          <li>
+            <strong>Chemical formulas</strong> (like <Chem>H2O</Chem> or <Chem>CO2</Chem>,{" "}
+            <SectionLink to="0-0-2-formulas">0.0.2</SectionLink> next) — describe a{" "}
+            <em>molecule</em>: multiple bonded atoms. A coefficient in front counts whole
+            molecules; a subscript after a symbol counts atoms of that element inside one
+            molecule.
+          </li>
+        </ul>
+        <p className="mt-3">
+          <strong>Golden rule:</strong> a formula's subscript (like the "2" in <Chem>H2O</Chem>)
+          is never an atomic number, a mass number, or a charge.
+        </p>
+      </ConfusionNote>
 
       <ConfusionNote title={<><Chem>2C</Chem>, <Chem>C2</Chem>, and He are three unrelated things</>}>
         <p>
