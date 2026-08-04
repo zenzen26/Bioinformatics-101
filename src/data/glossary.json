@@ -173,5 +173,120 @@
     "id": "beta-anomer",
     "term": "Beta (β) anomer",
     "shortDefinition": "The other ring form a sugar like glucose can take, with the -OH at that same carbon pointing the opposite way from the alpha anomer; the linkage found in cellulose."
+  },
+  {
+    "id": "ionic-bond",
+    "term": "Ionic bond",
+    "shortDefinition": "The electrical attraction between a positive cation and a negative anion, formed by one atom transferring electrons to another rather than sharing them."
+  },
+  {
+    "id": "electronegativity",
+    "term": "Electronegativity",
+    "shortDefinition": "A measure, on the Pauling scale, of how strongly an atom pulls shared electrons toward itself in a bond."
+  },
+  {
+    "id": "polar-covalent-bond",
+    "term": "Polar covalent bond",
+    "shortDefinition": "A covalent bond where electrons are shared unequally because the two atoms have different electronegativities, giving each atom a partial charge."
+  },
+  {
+    "id": "nonpolar-covalent-bond",
+    "term": "Nonpolar covalent bond",
+    "shortDefinition": "A covalent bond where electrons are shared roughly equally because the two atoms have similar (or identical) electronegativity."
+  },
+  {
+    "id": "dipole",
+    "term": "Dipole",
+    "shortDefinition": "A separation of partial positive and partial negative charge across a bond or molecule, from unequal electron sharing."
+  },
+  {
+    "id": "polar-molecule",
+    "term": "Polar molecule",
+    "shortDefinition": "A molecule whose bond dipoles don't cancel out geometrically, leaving a net partial-charge separation across the whole molecule (e.g. H2O)."
+  },
+  {
+    "id": "vsepr",
+    "term": "VSEPR theory",
+    "shortDefinition": "Valence Shell Electron Pair Repulsion — predicts a molecule's shape by assuming electron groups (bonded pairs and lone pairs) around a central atom arrange to maximize distance between them."
+  },
+  {
+    "id": "trigonal-pyramidal",
+    "term": "Trigonal pyramidal",
+    "shortDefinition": "A molecular shape with 3 bonded atoms and 1 lone pair on the central atom, like ammonia (NH3) — distinct from water's bent shape (2 bonded atoms, 2 lone pairs)."
+  },
+  {
+    "id": "hydrogen-bond",
+    "term": "Hydrogen bond",
+    "shortDefinition": "A weak electrostatic attraction between a hydrogen atom already covalently bonded to N, O, or F, and a lone pair of electrons on a nearby N, O, or F."
+  },
+  {
+    "id": "van-der-waals-forces",
+    "term": "Van der Waals forces",
+    "shortDefinition": "Weak, short-range attractions between molecules — including dipole-dipole attractions and London dispersion forces — distinct from covalent, ionic, and hydrogen bonds."
+  },
+  {
+    "id": "london-dispersion",
+    "term": "London dispersion force",
+    "shortDefinition": "A weak, temporary attraction caused by a fleeting, random imbalance in an atom's or molecule's electron cloud inducing a matching dipole in a neighbor."
+  },
+  {
+    "id": "hydrophobic-interaction",
+    "term": "Hydrophobic interaction",
+    "shortDefinition": "The tendency of nonpolar molecules or groups to cluster together in water, minimizing their contact with water rather than attracting each other directly."
+  },
+  {
+    "id": "hydrophilic",
+    "term": "Hydrophilic",
+    "shortDefinition": "\"Water-loving\" — describes polar or charged substances that mix and interact readily with water."
+  },
+  {
+    "id": "amphipathic",
+    "term": "Amphipathic",
+    "shortDefinition": "Having both a hydrophilic part and a hydrophobic part in the same molecule, as in a phospholipid."
+  },
+  {
+    "id": "cohesion",
+    "term": "Cohesion",
+    "shortDefinition": "The attraction between molecules of the same substance — in water, caused by hydrogen bonding between water molecules."
+  },
+  {
+    "id": "adhesion",
+    "term": "Adhesion",
+    "shortDefinition": "The attraction between molecules of different substances — in water, hydrogen bonding to a different polar or charged surface."
+  },
+  {
+    "id": "specific-heat",
+    "term": "Specific heat",
+    "shortDefinition": "The amount of energy required to raise the temperature of a given mass of a substance by 1°C; water's is unusually high due to hydrogen bonding."
+  },
+  {
+    "id": "heat-of-vaporization",
+    "term": "Heat of vaporization",
+    "shortDefinition": "The amount of energy required to convert a substance from liquid to gas; water's is unusually high because hydrogen bonds must be broken."
+  },
+  {
+    "id": "solvent",
+    "term": "Solvent",
+    "shortDefinition": "A substance, usually a liquid, that dissolves other substances (solutes); water's polarity makes it an effective solvent for ionic and polar substances."
+  },
+  {
+    "id": "ph",
+    "term": "pH",
+    "shortDefinition": "A measure of hydrogen ion concentration in a solution, calculated as −log[H+], on a scale from 0 (acidic) to 14 (basic), with 7 neutral."
+  },
+  {
+    "id": "acid",
+    "term": "Acid",
+    "shortDefinition": "A substance that increases the concentration of hydrogen ions (H+) in a solution, acting as a proton donor."
+  },
+  {
+    "id": "base",
+    "term": "Base",
+    "shortDefinition": "A substance that decreases the concentration of hydrogen ions in a solution (or provides hydroxide ions), acting as a proton acceptor."
+  },
+  {
+    "id": "buffer",
+    "term": "Buffer",
+    "shortDefinition": "A substance or system that resists changes in pH by absorbing or releasing hydrogen ions, such as the bicarbonate buffer system that stabilizes blood pH."
   }
 ]

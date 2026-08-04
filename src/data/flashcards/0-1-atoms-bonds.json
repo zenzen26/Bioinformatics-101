@@ -1,0 +1,90 @@
+{
+  "chapterId": "0-1-atoms-bonds",
+  "cards": [
+    {
+      "id": "0-1-fc-1",
+      "front": "What's the fundamental difference between a covalent bond and an ionic bond?",
+      "back": "A covalent bond shares electrons between two atoms. An ionic bond transfers an electron from one atom to another outright, then holds the resulting cation and anion together by electrical attraction."
+    },
+    {
+      "id": "0-1-fc-2",
+      "front": "Why doesn't NaCl exist as discrete two-atom molecules the way H2O does?",
+      "back": "Ionic attraction is isotropic (the same in every direction), so each Na+ ion is equally attracted to every nearby Cl- ion, not just one partner. This causes ions to pack into a repeating 3D lattice instead of pairing off into discrete molecules."
+    },
+    {
+      "id": "0-1-fc-3",
+      "front": "What determines whether a covalent bond is nonpolar, polar, or effectively ionic?",
+      "back": "The electronegativity difference (ΔEN) between the two atoms. Per OpenStax's rough guide: ΔEN below about 0.4 is nonpolar covalent, 0.4-1.8 is polar covalent, and above about 1.8 is considered ionic — a spectrum, not a hard boundary."
+    },
+    {
+      "id": "0-1-fc-3b",
+      "front": "Without memorizing Pauling numbers, how can you tell which of two atoms in a bond pulls electrons harder?",
+      "back": "Use the periodic trend: electronegativity increases moving up and to the right across the table (ignoring noble gases). Fluorine (top-right) pulls hardest, oxygen is a close second. Whichever atom sits further right/up between the two usually pulls harder."
+    },
+    {
+      "id": "0-1-fc-4",
+      "front": "CO2 has two polar C=O bonds, but the molecule overall is nonpolar. Why?",
+      "back": "CO2 is linear, so the two bond dipoles point in exactly opposite directions and cancel out geometrically. Bond polarity alone isn't enough to make a molecule polar — the geometry has to leave a net dipole, the way water's bent shape does."
+    },
+    {
+      "id": "0-1-fc-4b",
+      "front": "According to VSEPR theory, what determines a molecule's 3D shape?",
+      "back": "Electron groups around a central atom (both bonded pairs and lone pairs) repel each other and arrange themselves to maximize distance between them. Count the electron groups on the central atom, and the resulting shape follows automatically."
+    },
+    {
+      "id": "0-1-fc-4c",
+      "front": "Water's central oxygen has 4 electron groups (2 bonded pairs + 2 lone pairs), the same count as ammonia's nitrogen (3 bonded pairs + 1 lone pair). Are their molecular shapes the same?",
+      "back": "No. Water has 2 bonded pairs + 2 lone pairs, giving a bent (angular) molecular shape. Ammonia has 3 bonded pairs + 1 lone pair, giving a trigonal pyramidal shape. Both start from a tetrahedral electron-pair geometry, but a different number of lone pairs vs. bonded atoms produces a different visible molecular shape."
+    },
+    {
+      "id": "0-1-fc-5",
+      "front": "What are the precise requirements for a hydrogen bond to form?",
+      "back": "A hydrogen atom must already be covalently bonded to a highly electronegative atom (N, O, or F) — the donor — and then be attracted to a lone pair of electrons on another N, O, or F atom — the acceptor. Not just any hydrogen-containing bond counts."
+    },
+    {
+      "id": "0-1-fc-6",
+      "front": "How many hydrogen bonds hold together adenine-thymine vs. guanine-cytosine base pairs in DNA?",
+      "back": "Adenine and thymine form 2 hydrogen bonds; guanine and cytosine form 3. This is why GC-rich DNA is more thermally stable than AT-rich DNA."
+    },
+    {
+      "id": "0-1-fc-7",
+      "front": "What is a London dispersion force, and why does it exist at all if atoms are neutral?",
+      "back": "A momentary, random imbalance in an atom's electron cloud creates a temporary dipole, which induces a matching dipole in a neighboring atom — producing a brief, weak attraction. It's the only intermolecular force available between fully nonpolar atoms/molecules."
+    },
+    {
+      "id": "0-1-fc-8",
+      "front": "Geckos can stick to smooth vertical surfaces using only weak London dispersion forces. How?",
+      "back": "Each individual dispersion force is tiny, but a gecko's toes have millions of microscopic hair-like spatulae, each making its own weak contact — summed together across millions of contacts, the total adhesive force is strong."
+    },
+    {
+      "id": "0-1-fc-9",
+      "front": "What actually drives the hydrophobic effect — do nonpolar molecules attract each other strongly?",
+      "back": "No — individually, nonpolar molecules attract each other only weakly (via dispersion forces). The real driver is water: an isolated nonpolar solute forces surrounding water into an ordered, entropy-costly cage-like structure. Clustering nonpolar molecules together reduces that ordered surface area, increasing overall entropy — an indirect, water-driven effect."
+    },
+    {
+      "id": "0-1-fc-10",
+      "front": "In a phospholipid bilayer, which part faces the water and which part faces away?",
+      "back": "The hydrophilic phosphate head faces outward, toward the surrounding water. The hydrophobic fatty acid tails face inward, away from water, packed against the tails of the opposite layer."
+    },
+    {
+      "id": "0-1-fc-11",
+      "front": "Name three distinct properties of water caused by hydrogen bonding, and one biological consequence of each.",
+      "back": "Cohesion (water molecules H-bond to each other) enables water columns to rise through plant xylem. High specific heat (H-bonds absorb energy before temperature rises) lets water buffer body/aquatic temperature. Ice being less dense than liquid water (H-bonds lock a fixed lattice) lets ice float and insulate water below it."
+    },
+    {
+      "id": "0-1-fc-12",
+      "front": "What does pH actually measure, mathematically?",
+      "back": "pH = −log[H+], the negative base-10 logarithm of hydrogen ion concentration. Because it's logarithmic, each whole-number drop in pH means a 10x increase in H+ concentration."
+    },
+    {
+      "id": "0-1-fc-13",
+      "front": "In the Brønsted-Lowry sense, what's the difference between an acid and a base?",
+      "back": "An acid is a proton (H+) donor — it increases H+ concentration in solution. A base is a proton acceptor — it decreases H+ concentration (or provides OH- ions that combine with H+)."
+    },
+    {
+      "id": "0-1-fc-14",
+      "front": "Human blood is tightly regulated to pH 7.4. What happens biologically if pH drifts too far from that?",
+      "back": "Enzymes and other proteins depend on a specific pH to hold their correct folded shape and charge state; large deviations disrupt protein function. The body uses buffer systems (like carbonic acid/bicarbonate) to resist pH swings and keep blood near 7.4."
+    }
+  ]
+}

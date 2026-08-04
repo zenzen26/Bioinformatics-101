@@ -29,8 +29,10 @@ Each subchapter has: **what to learn**, **resources**, and **tags** (use tags to
 ### 0.1 Atoms, bonds, and molecular interactions
 - What to learn: covalent/ionic/hydrogen bonds, polarity, pH & acids/bases, why water's properties matter for life
 - Resources:
-  - MIT OCW 5.111 *Principles of Chemical Science* (lectures 1–5 only, via YouTube "MIT OpenCourseWare" channel)
+  - MIT OCW 5.111 *Principles of Chemical Science* — Unit II "Chemical Bonding & Structure," lectures 8–12 (not 1–5 — verified against the real Fall 2014 syllabus; lectures 1–7 cover atomic structure first)
+  - MIT OCW 7.01SC *Fundamentals of Biology* — "Covalent Bonds, Hydrogen Bonds" lecture (frames bonding as 5 types relevant to biology: covalent, ionic, hydrogen, van der Waals, hydrophobicity)
   - OpenStax *Biology 2e*, Unit 1 "The Chemistry of Life" (free textbook)
+  - OpenStax *Chemistry 2e*, Ch. 7 "Chemical Bonding and Molecular Geometry" and Ch. 10.1 "Intermolecular Forces"
 - Tags: `#chemistry` `#foundations` `#bonds` `#pH`
 
 ### 0.2 Organic chemistry essentials

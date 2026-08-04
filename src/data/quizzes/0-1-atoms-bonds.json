@@ -1,0 +1,110 @@
+{
+  "chapterId": "0-1-atoms-bonds",
+  "questions": [
+    {
+      "id": "0-1-q1",
+      "question": "Two atoms form a bond by transferring an electron from one to the other, rather than sharing it. What type of bond is this?",
+      "options": ["Covalent bond", "Ionic bond", "Hydrogen bond", "London dispersion force"],
+      "correctIndex": 1,
+      "explanation": "Ionic bonds form by electron transfer, creating a cation and an anion held together by electrical attraction. Covalent bonds involve sharing electrons instead."
+    },
+    {
+      "id": "0-1-q2",
+      "question": "Without recalling any specific Pauling values, which bond would you predict is more polar: C-N, or C-Cl?",
+      "options": [
+        "C-N — nitrogen is closer to carbon on the periodic table, so the pull difference is smaller",
+        "C-Cl — chlorine sits further right/up than nitrogen relative to carbon's position, and both N and Cl are well above carbon's own pulling power",
+        "They must be exactly equal, since both are 'FONCl' elements",
+        "Neither bond can be polar because carbon is the central atom"
+      ],
+      "correctIndex": 1,
+      "explanation": "Trends, not memorized decimals: electronegativity increases up and to the right. Chlorine and nitrogen are both well above carbon's pulling power (both bonds are polar), but with real Pauling values essentially tied between N and Cl, the honest answer is 'roughly comparable, both clearly polar' rather than a confident ranking — this question is really testing that you reach for the trend instead of a memorized mnemonic order, not that you can rank N vs. Cl precisely."
+    },
+    {
+      "id": "0-1-q2b",
+      "question": "Ammonia (NH3) has a central nitrogen with 3 bonded hydrogens and 1 lone pair. Using VSEPR reasoning (not memorized shape names), how many total electron groups does nitrogen have, and is ammonia's molecular shape identical to water's?",
+      "options": [
+        "3 electron groups; yes, identical to water",
+        "4 electron groups; no — different bonded-pair/lone-pair split produces a different shape (trigonal pyramidal, not bent)",
+        "4 electron groups; yes, identical to water since both have 4 total groups",
+        "1 electron group; no, unrelated to water"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nitrogen has 3 bonded pairs + 1 lone pair = 4 electron groups total, same total as water's oxygen (2 bonded + 2 lone pairs = 4). But the split between bonded pairs and lone pairs differs, so the resulting molecular shape (counting only atoms) differs too: ammonia is trigonal pyramidal, water is bent. Same electron-pair geometry (tetrahedral), different molecular geometry."
+    },
+    {
+      "id": "0-1-q3",
+      "question": "Which of the following correctly describes what's required for a hydrogen bond to form?",
+      "options": [
+        "Any hydrogen atom attracted to any other atom",
+        "A hydrogen covalently bonded to carbon, attracted to another carbon's electrons",
+        "A hydrogen covalently bonded to N, O, or F, attracted to a lone pair on another N, O, or F",
+        "Two hydrogen atoms sharing electrons with each other"
+      ],
+      "correctIndex": 2,
+      "explanation": "A hydrogen bond specifically requires H already covalently bonded to a highly electronegative atom (N, O, or F — the donor), attracted to a lone pair on another N, O, or F (the acceptor). Carbon isn't electronegative enough to participate as donor or acceptor in a standard hydrogen bond."
+    },
+    {
+      "id": "0-1-q4",
+      "question": "A DNA strand is unusually rich in guanine-cytosine (G-C) base pairs compared to adenine-thymine (A-T) pairs. Based on hydrogen bond count, would you expect this strand to separate (denature) at a higher or lower temperature than an A-T-rich strand?",
+      "options": [
+        "Higher — G-C pairs form 3 hydrogen bonds vs. A-T's 2, so more energy is needed to break them apart",
+        "Lower — G-C pairs form fewer hydrogen bonds and separate more easily",
+        "The same — hydrogen bond count doesn't affect how much energy is needed to separate strands",
+        "Impossible to say without knowing the ionic bonds present"
+      ],
+      "correctIndex": 0,
+      "explanation": "G-C pairs form 3 hydrogen bonds, A-T pairs form only 2. More hydrogen bonds per base pair means more total energy required to pull the strands apart, so a G-C-rich strand denatures at a higher temperature."
+    },
+    {
+      "id": "0-1-q5",
+      "question": "Why can two nonpolar, uncharged noble gas atoms still attract each other weakly, even with no permanent dipole?",
+      "options": [
+        "They form a hydrogen bond between their electron shells",
+        "A momentary, random imbalance in one atom's electron cloud creates a temporary dipole, inducing a matching dipole in its neighbor (a London dispersion force)",
+        "They transfer electrons back and forth continuously",
+        "Noble gas atoms cannot attract each other under any circumstances"
+      ],
+      "correctIndex": 1,
+      "explanation": "London dispersion forces arise from instantaneous, temporary dipoles caused by random fluctuations in electron position, which induce a corresponding dipole in a nearby atom or molecule. This is the only intermolecular attraction available to fully nonpolar, uncharged particles."
+    },
+    {
+      "id": "0-1-q6",
+      "question": "A protein folds so that its nonpolar amino acid side chains end up clustered in the core, away from the surrounding water. What is the primary driving force behind this?",
+      "options": [
+        "The nonpolar side chains form strong covalent bonds with each other in the core",
+        "Ionic bonds pull the nonpolar side chains together",
+        "The hydrophobic effect — clustering nonpolar groups together reduces the ordered, entropy-costly water structure that would otherwise form around each one individually",
+        "Nonpolar side chains are repelled by covalent bonds elsewhere in the protein"
+      ],
+      "correctIndex": 2,
+      "explanation": "The hydrophobic effect isn't primarily nonpolar molecules attracting each other directly — it's driven by water. An isolated nonpolar group forces nearby water into an ordered cage-like arrangement, which is unfavorable. Clustering nonpolar groups together minimizes that ordered water surface, increasing overall entropy."
+    },
+    {
+      "id": "0-1-q7",
+      "question": "Which property of water is explained by hydrogen bonds locking water molecules into a fixed, more spread-out hexagonal lattice as it freezes?",
+      "options": [
+        "High specific heat",
+        "Ice being less dense than liquid water",
+        "Water acting as a universal solvent",
+        "Surface tension"
+      ],
+      "correctIndex": 1,
+      "explanation": "In ice, hydrogen bonds hold water molecules in a fixed hexagonal lattice that keeps them farther apart on average than in liquid water, making ice less dense — which is why it floats and insulates the water below it."
+    },
+    {
+      "id": "0-1-q8",
+      "question": "Solution A has a pH of 4, and Solution B has a pH of 6. Approximately how many times greater is the H+ concentration in Solution A compared to Solution B?",
+      "options": ["2 times", "10 times", "100 times", "It's impossible to compare without more information"],
+      "correctIndex": 2,
+      "explanation": "pH is a base-10 logarithmic scale (pH = -log[H+]), so each whole-number step is a 10x change in H+ concentration. A 2-unit difference (pH 4 vs. pH 6) means a 10 x 10 = 100-fold difference in H+ concentration."
+    },
+    {
+      "id": "0-1-q9",
+      "question": "A substance is described as a 'proton acceptor' in the Brønsted-Lowry sense. What is it?",
+      "options": ["An acid", "A base", "A buffer only, never an acid or base", "A hydrogen bond donor"],
+      "correctIndex": 1,
+      "explanation": "In the Brønsted-Lowry framing, a base accepts a proton (H+), while an acid donates one. A base lowers H+ concentration in solution; an acid raises it."
+    }
+  ]
+}

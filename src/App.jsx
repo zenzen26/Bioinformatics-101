@@ -4,6 +4,7 @@ import Home from "./pages/Home";
 import Roadmap from "./pages/Roadmap";
 import Glossary from "./pages/Glossary";
 import Chapter0_0 from "./pages/chapters/Chapter0_0";
+import Chapter0_1 from "./pages/chapters/Chapter0_1";
 
 export default function App() {
   return (
@@ -13,6 +14,7 @@ export default function App() {
         <Route path="/roadmap" element={<Roadmap />} />
         <Route path="/glossary" element={<Glossary />} />
         <Route path="/chapters/0-0-absolute-basics" element={<Chapter0_0 />} />
+        <Route path="/chapters/0-1-atoms-bonds" element={<Chapter0_1 />} />
       </Route>
     </Routes>
   );
