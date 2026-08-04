@@ -337,12 +337,22 @@ export default function Chapter0_1() {
           <BoilingWaterDiagram />
         </div>
         <p className="mt-3">
-          Water's O–H bond is polar — but polarity isn't why it's hard to break. It's hard to
-          break because it's a <strong>covalent</strong> bond (~464 kJ/mol). The hydrogen bond{" "}
-          <em>between</em> separate molecules is a different bond, about 1/20th as strong per MIT
-          7.01SC's "molecular Velcro" framing — that's the one boiling breaks. Steam is still
-          intact <Chem>H2O</Chem>; only electrolysis breaks the covalent bond.
+          Water's O–H bond is polar — but polarity isn't why it's hard to break:
         </p>
+        <ul className="mt-2 flex flex-col gap-1.5">
+          <li>
+            <strong>O–H covalent bond</strong> (inside one molecule) — strong, ~464 kJ/mol. This
+            is what actually holds the molecule together.
+          </li>
+          <li>
+            <strong>Hydrogen bond</strong> (between separate molecules) — a different, much
+            weaker bond, about 1/20th as strong per MIT 7.01SC's "molecular Velcro" framing. This
+            is the one boiling breaks.
+          </li>
+          <li>
+            Steam is still intact <Chem>H2O</Chem> — only electrolysis breaks the covalent bond.
+          </li>
+        </ul>
       </ConfusionNote>
 
       <p className="mt-4 font-body text-sm leading-relaxed text-ink-700 sm:text-base">
@@ -433,16 +443,26 @@ export default function Chapter0_1() {
       </div>
 
       <p className="mt-4 font-body text-sm leading-relaxed text-ink-700 sm:text-base">
-        Water molecules constantly hydrogen-bond to each other. When a nonpolar (
-        <GlossaryTerm id="hydrophilic">hydrophilic</GlossaryTerm>'s opposite) molecule sits in
-        water, it can't form hydrogen bonds itself — so the surrounding water is forced into a
-        more ordered, cage-like arrangement around it to preserve as many water-water hydrogen
-        bonds as possible. That ordering lowers entropy, which is thermodynamically costly.
-        Clustering nonpolar molecules together shrinks the total surface area of ordered water
-        needed, releasing some of that ordered structure and raising entropy overall — which is
-        why the clustering happens spontaneously, even though the nonpolar molecules aren't
-        strongly attracting each other directly.
+        Water molecules constantly hydrogen-bond to each other. Step by step, here's what happens
+        when a nonpolar (<GlossaryTerm id="hydrophilic">hydrophilic</GlossaryTerm>'s opposite)
+        molecule sits in water:
       </p>
+      <ul className="mt-3 flex flex-col gap-2 font-body text-sm leading-relaxed text-ink-700 sm:text-base">
+        <li>It can't form hydrogen bonds itself.</li>
+        <li>
+          So the surrounding water is forced into a more ordered, cage-like arrangement around it,
+          to preserve as many water-water hydrogen bonds as possible.
+        </li>
+        <li>That ordering lowers entropy, which is thermodynamically costly.</li>
+        <li>
+          Clustering nonpolar molecules together shrinks the total surface area of ordered water
+          needed, releasing some of that ordered structure and raising entropy overall.
+        </li>
+        <li>
+          That's why the clustering happens spontaneously — even though the nonpolar molecules
+          aren't strongly attracting each other directly.
+        </li>
+      </ul>
 
       <ConfusionNote title="Hydrophobic molecules don't 'attract' each other — water pushes them together">
         <p>
@@ -532,22 +552,34 @@ export default function Chapter0_1() {
         <IceLatticeDiagram />
       </div>
 
-      <p className="mt-4 font-body text-sm leading-relaxed text-ink-700 sm:text-base">
-        Most substances get <em>denser</em> when they freeze — lower kinetic energy lets
-        molecules pack closer together. Water does the opposite: freezing locks hydrogen bonds
-        into a fixed, repeating hexagonal lattice that holds molecules{" "}
-        <em>farther apart</em> than the disordered liquid does. Same mass, more volume: ice is
-        less dense, and floats.
-      </p>
+      <ul className="mt-4 flex flex-col gap-1.5 font-body text-sm leading-relaxed text-ink-700 sm:text-base">
+        <li>
+          <strong>Most substances</strong> get <em>denser</em> when they freeze — lower kinetic
+          energy lets molecules pack closer together.
+        </li>
+        <li>
+          <strong>Water does the opposite</strong>: freezing locks hydrogen bonds into a fixed,
+          repeating hexagonal lattice that holds molecules <em>farther apart</em> than the
+          disordered liquid does.
+        </li>
+        <li>Same mass, more volume: ice is less dense, and floats.</li>
+      </ul>
 
       <p className="font-body text-sm leading-relaxed text-ink-700 sm:text-base">
-        Water as a <GlossaryTerm id="solvent">solvent</GlossaryTerm> is worth expanding: because
-        water is polar, it can surround ionic compounds like NaCl (<SectionLink to="0-1-1-ionic">0.1.1</SectionLink>)
-        with its own partial charges — oxygen's δ− end orienting toward Na<sup>+</sup>, hydrogen's
-        δ+ end orienting toward Cl<sup>−</sup> — pulling the lattice apart into solution. This
-        same polarity is why oils and fats (nonpolar) don't mix with water, setting up the
-        hydrophobic effect from <SectionLink to="0-1-5-hydrophobic">0.1.5</SectionLink>.
+        Water as a <GlossaryTerm id="solvent">solvent</GlossaryTerm> is worth expanding:
       </p>
+      <ul className="mt-3 flex flex-col gap-2 font-body text-sm leading-relaxed text-ink-700 sm:text-base">
+        <li>
+          Because water is polar, it can surround ionic compounds like NaCl (
+          <SectionLink to="0-1-1-ionic">0.1.1</SectionLink>) with its own partial charges —
+          oxygen's δ− end orienting toward Na<sup>+</sup>, hydrogen's δ+ end orienting toward Cl
+          <sup>−</sup> — pulling the lattice apart into solution.
+        </li>
+        <li>
+          That same polarity is why oils and fats (nonpolar) don't mix with water, setting up the
+          hydrophobic effect from <SectionLink to="0-1-5-hydrophobic">0.1.5</SectionLink>.
+        </li>
+      </ul>
 
       <Callout title={<>The rule underneath all of this: "like dissolves like"</>}>
         <p>
@@ -617,10 +649,14 @@ export default function Chapter0_1() {
 
       <p className="mt-4 font-body text-sm leading-relaxed text-ink-700 sm:text-base">
         Pure water sits at pH 7 (neutral). Below 7 is acidic, above 7 is basic/alkaline. A few
-        concrete biological reference points, from OpenStax Biology 2e: blood is tightly held near
-        pH 7.4, the interior of a typical cell is around pH 6.8, stomach acid is roughly pH 1-2,
-        and seawater is around pH 8.0.
+        concrete biological reference points, from OpenStax Biology 2e:
       </p>
+      <ul className="mt-3 flex flex-col gap-1.5 font-body text-sm leading-relaxed text-ink-700 sm:text-base">
+        <li>Blood — tightly held near pH 7.4</li>
+        <li>Interior of a typical cell — around pH 6.8</li>
+        <li>Stomach acid — roughly pH 1-2</li>
+        <li>Seawater — around pH 8.0</li>
+      </ul>
 
       <Callout title="Why pH stability matters biologically">
         <p>
