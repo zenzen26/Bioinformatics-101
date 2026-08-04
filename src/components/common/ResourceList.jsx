@@ -1,8 +1,8 @@
-export default function ResourceList({ resources }) {
+export default function ResourceList({ resources, id }) {
   if (!resources?.length) return null;
 
   return (
-    <section aria-labelledby="resources-heading" className="my-8">
+    <section id={id} aria-labelledby="resources-heading" className="my-8 scroll-mt-24">
       <h3
         id="resources-heading"
         className="underline-squiggle mb-4 inline-block font-heading text-lg font-bold text-ink-900 sm:text-xl"
