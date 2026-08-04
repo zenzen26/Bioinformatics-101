@@ -8,6 +8,7 @@ import SectionLink from "../../components/common/SectionLink";
 import FlashcardDeck from "../../components/flashcards/FlashcardDeck";
 import QuizSection from "../../components/quiz/QuizSection";
 import ResourceList from "../../components/common/ResourceList";
+import DataTable from "../../components/common/DataTable";
 import {
   CovalentShareDiagram,
   IonicTransferDiagram,
@@ -466,57 +467,46 @@ export default function Chapter0_1() {
         extensively with other water molecules (<SectionLink to="0-1-3-hydrogen">0.1.3</SectionLink>).
       </p>
 
-      <div className="paper-shadow my-6 overflow-x-auto rounded-sm border border-paper-line bg-paper-50">
-        <table className="w-full min-w-[560px] border-collapse text-left font-body text-sm">
-          <thead>
-            <tr className="border-b border-paper-line text-xs uppercase tracking-wide text-sub-500">
-              <th className="p-3 font-semibold">Property</th>
-              <th className="p-3 font-semibold">Hydrogen-bond mechanism</th>
-              <th className="p-3 font-semibold">Biological consequence</th>
-            </tr>
-          </thead>
-          <tbody>
-            {[
-              [
-                "Cohesion",
-                "Water molecules hydrogen-bond to each other, resisting separation.",
-                "Continuous water columns can be pulled up through plant xylem from root to leaf.",
-              ],
-              [
-                "Adhesion",
-                "Water hydrogen-bonds to other polar/charged surfaces, sometimes more strongly than to itself.",
-                "Capillary action — water \"climbs\" narrow tubes, aiding transport in plants.",
-              ],
-              [
-                "High specific heat",
-                "Breaking/reforming the hydrogen-bond network absorbs energy before temperature rises.",
-                "Water buffers internal body temperature and stabilizes aquatic habitats against rapid swings.",
-              ],
-              [
-                "High heat of vaporization",
-                "Hydrogen bonds must be broken for a molecule to escape as vapor — this costs significant energy.",
-                "Sweat evaporation carries substantial heat away from the body, aiding thermoregulation.",
-              ],
-              [
-                "Ice floats",
-                "In ice, hydrogen bonds lock molecules into a fixed hexagonal lattice, spacing them out more than in liquid water.",
-                "Ice insulates the water below it, letting aquatic life survive under a frozen surface.",
-              ],
-              [
-                "Universal solvent",
-                "Polar water molecules surround and separate ionic/polar solutes into solution.",
-                "Enables nutrient transport and virtually all biochemical reactions, which occur in water.",
-              ],
-            ].map(([prop, mech, bio]) => (
-              <tr key={prop} className="border-b border-paper-line last:border-0 align-top">
-                <td className="p-3 font-semibold text-teal-700">{prop}</td>
-                <td className="p-3 text-ink-700">{mech}</td>
-                <td className="p-3 text-ink-700">{bio}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
+      <DataTable
+        minWidth={560}
+        columns={[
+          { header: "Property", cellClassName: "font-semibold text-teal-700" },
+          { header: "Hydrogen-bond mechanism" },
+          { header: "Biological consequence" },
+        ]}
+        rows={[
+          [
+            "Cohesion",
+            "Water molecules hydrogen-bond to each other, resisting separation.",
+            "Continuous water columns can be pulled up through plant xylem from root to leaf.",
+          ],
+          [
+            "Adhesion",
+            "Water hydrogen-bonds to other polar/charged surfaces, sometimes more strongly than to itself.",
+            "Capillary action — water \"climbs\" narrow tubes, aiding transport in plants.",
+          ],
+          [
+            "High specific heat",
+            "Breaking/reforming the hydrogen-bond network absorbs energy before temperature rises.",
+            "Water buffers internal body temperature and stabilizes aquatic habitats against rapid swings.",
+          ],
+          [
+            "High heat of vaporization",
+            "Hydrogen bonds must be broken for a molecule to escape as vapor — this costs significant energy.",
+            "Sweat evaporation carries substantial heat away from the body, aiding thermoregulation.",
+          ],
+          [
+            "Ice floats",
+            "In ice, hydrogen bonds lock molecules into a fixed hexagonal lattice, spacing them out more than in liquid water.",
+            "Ice insulates the water below it, letting aquatic life survive under a frozen surface.",
+          ],
+          [
+            "Universal solvent",
+            "Polar water molecules surround and separate ionic/polar solutes into solution.",
+            "Enables nutrient transport and virtually all biochemical reactions, which occur in water.",
+          ],
+        ]}
+      />
 
       <p className="font-body text-sm leading-relaxed text-ink-700 sm:text-base">
         Water as a <GlossaryTerm id="solvent">solvent</GlossaryTerm> is worth expanding: because

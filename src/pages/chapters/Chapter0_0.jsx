@@ -5,6 +5,8 @@ import Callout from "../../components/common/Callout";
 import ConfusionNote from "../../components/common/ConfusionNote";
 import Chem from "../../components/common/Chem";
 import SectionLink from "../../components/common/SectionLink";
+import DataTable from "../../components/common/DataTable";
+import WorkedExample from "../../components/common/WorkedExample";
 import FlashcardDeck from "../../components/flashcards/FlashcardDeck";
 import QuizSection from "../../components/quiz/QuizSection";
 import ResourceList from "../../components/common/ResourceList";
@@ -149,38 +151,24 @@ export default function Chapter0_0() {
         </li>
       </ul>
 
-      <div className="paper-shadow my-6 overflow-x-auto rounded-sm border border-paper-line bg-paper-50">
-        <table className="w-full min-w-[420px] border-collapse text-left font-body text-sm">
-          <caption className="p-3 text-left text-xs font-semibold uppercase tracking-wide text-teal-700">
-            CHNOPS — roughly 97–98% of living biomass
-          </caption>
-          <thead>
-            <tr className="border-b border-paper-line text-xs uppercase tracking-wide text-sub-500">
-              <th className="p-3 font-semibold">Element</th>
-              <th className="p-3 font-semibold">Symbol</th>
-              <th className="p-3 font-semibold">Atomic #</th>
-              <th className="p-3 font-semibold">Role in biology</th>
-            </tr>
-          </thead>
-          <tbody>
-            {[
-              ["Hydrogen", "H", 1, "Water, all organic molecules; forms 1 bond"],
-              ["Carbon", "C", 6, "Backbone of every organic molecule; forms 4 bonds"],
-              ["Nitrogen", "N", 7, "Proteins, DNA/RNA bases; forms 3 bonds"],
-              ["Oxygen", "O", 8, "Water, carbohydrates, respiration; forms 2 bonds"],
-              ["Phosphorus", "P", 15, "DNA/RNA backbone, ATP; forms 5 bonds"],
-              ["Sulfur", "S", 16, "Amino acids cysteine & methionine; forms 2 bonds"],
-            ].map(([name, sym, z, role]) => (
-              <tr key={sym} className="border-b border-paper-line last:border-0">
-                <td className="p-3">{name}</td>
-                <td className="p-3 font-mono font-semibold text-teal-700">{sym}</td>
-                <td className="p-3 font-mono tabular-nums">{z}</td>
-                <td className="p-3 text-ink-700">{role}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
+      <DataTable
+        caption="CHNOPS — roughly 97–98% of living biomass"
+        minWidth={420}
+        columns={[
+          { header: "Element" },
+          { header: "Symbol", cellClassName: "font-mono font-semibold text-teal-700" },
+          { header: "Atomic #", cellClassName: "font-mono tabular-nums" },
+          { header: "Role in biology" },
+        ]}
+        rows={[
+          ["Hydrogen", "H", 1, "Water, all organic molecules; forms 1 bond"],
+          ["Carbon", "C", 6, "Backbone of every organic molecule; forms 4 bonds"],
+          ["Nitrogen", "N", 7, "Proteins, DNA/RNA bases; forms 3 bonds"],
+          ["Oxygen", "O", 8, "Water, carbohydrates, respiration; forms 2 bonds"],
+          ["Phosphorus", "P", 15, "DNA/RNA backbone, ATP; forms 5 bonds"],
+          ["Sulfur", "S", 16, "Amino acids cysteine & methionine; forms 2 bonds"],
+        ]}
+      />
 
       <p className="font-body text-sm leading-relaxed text-ink-700 sm:text-base">
         A handful of other elements matter as <GlossaryTerm id="ion">ions</GlossaryTerm> — atoms
@@ -258,83 +246,69 @@ export default function Chapter0_0() {
         </p>
       </ConfusionNote>
 
-      <div className="paper-shadow my-6 overflow-x-auto rounded-sm border border-paper-line bg-paper-50">
-        <table className="w-full min-w-[520px] border-collapse text-left font-body text-sm">
-          <thead>
-            <tr className="border-b border-paper-line text-xs uppercase tracking-wide text-sub-500">
-              <th className="p-3 font-semibold">Notation</th>
-              <th className="p-3 font-semibold">Meaning</th>
-              <th className="p-3 font-semibold">Atomic number involved?</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr className="border-b border-paper-line">
-              <td className="p-3 font-mono">C</td>
-              <td className="p-3 text-ink-700">One carbon atom</td>
-              <td className="p-3 text-ink-700">6 (carbon, always)</td>
-            </tr>
-            <tr className="border-b border-paper-line">
-              <td className="p-3 font-mono text-base">
-                2C
-                <span className="ml-2 align-middle font-body text-[0.65rem] font-semibold uppercase tracking-wide text-teal-700">
-                  coefficient
-                </span>
-              </td>
-              <td className="p-3 text-ink-700">2 — normal size, in front — two separate carbon atoms</td>
-              <td className="p-3 text-ink-700">Each is still 6 (still carbon)</td>
-            </tr>
-            <tr className="border-b border-paper-line">
-              <td className="p-3 font-mono text-base">
-                C<sub>2</sub>
-                <span className="ml-2 align-middle font-body text-[0.65rem] font-semibold uppercase tracking-wide text-incorrect-700">
-                  subscript
-                </span>
-              </td>
-              <td className="p-3 text-ink-700">
-                2 — small, after the symbol — one molecule of 2 bonded carbon atoms (rare,
-                unstable species)
-              </td>
-              <td className="p-3 text-ink-700">Each atom is still 6</td>
-            </tr>
-            <tr className="border-b border-paper-line">
-              <td className="p-3 font-mono">He</td>
-              <td className="p-3 text-ink-700">One helium atom — a completely different element</td>
-              <td className="p-3 text-ink-700">2 (helium, always) — unrelated to any "2" above</td>
-            </tr>
-            <tr className="border-b border-paper-line">
-              <td className="p-3 font-mono text-base">
-                <sup className="mr-0.5 text-xs">12</sup>C
-                <span className="ml-2 align-middle font-body text-[0.65rem] font-semibold uppercase tracking-wide text-teal-700">
-                  top-left
-                </span>
-              </td>
-              <td className="p-3 text-ink-700">Carbon-12 — an isotope with mass number 12</td>
-              <td className="p-3 text-ink-700">Still 6 (mass number ≠ atomic number)</td>
-            </tr>
-            <tr>
-              <td className="p-3 font-mono text-base">
-                <sub>8</sub>C
-                <span className="ml-2 align-middle font-body text-[0.65rem] font-semibold uppercase tracking-wide text-incorrect-700">
-                  bottom-left
-                </span>
-              </td>
-              <td className="p-3 text-ink-700">
-                Impossible: written in the bottom-left (atomic number) position, this claims
-                carbon has atomic number 8 — but atomic number 8 is oxygen's identity, not
-                carbon's. Carbon is always <sub>6</sub>C.
-              </td>
-              <td className="p-3 text-ink-700 italic">
-                N/A — this notation could never be correct for carbon
-              </td>
-            </tr>
-          </tbody>
-        </table>
-        <p className="border-t border-paper-line p-3 font-body text-xs text-sub-500">
-          Disclaimer: some rows above (like <Chem>C2</Chem>) describe real but unstable/rare
-          species included only to contrast subscript vs. coefficient — not something you'll
-          encounter often.
-        </p>
-      </div>
+      <DataTable
+        minWidth={520}
+        columns={[
+          { header: "Notation", cellClassName: "font-mono text-base" },
+          { header: "Meaning" },
+          { header: "Atomic number involved?" },
+        ]}
+        rows={[
+          ["C", "One carbon atom", "6 (carbon, always)"],
+          [
+            <>
+              2C
+              <span className="ml-2 align-middle font-body text-[0.65rem] font-semibold uppercase tracking-wide text-teal-700">
+                coefficient
+              </span>
+            </>,
+            "2 — normal size, in front — two separate carbon atoms",
+            "Each is still 6 (still carbon)",
+          ],
+          [
+            <>
+              C<sub>2</sub>
+              <span className="ml-2 align-middle font-body text-[0.65rem] font-semibold uppercase tracking-wide text-incorrect-700">
+                subscript
+              </span>
+            </>,
+            "2 — small, after the symbol — one molecule of 2 bonded carbon atoms (rare, unstable species)",
+            "Each atom is still 6",
+          ],
+          ["He", "One helium atom — a completely different element", "2 (helium, always) — unrelated to any \"2\" above"],
+          [
+            <>
+              <sup className="mr-0.5 text-xs">12</sup>C
+              <span className="ml-2 align-middle font-body text-[0.65rem] font-semibold uppercase tracking-wide text-teal-700">
+                top-left
+              </span>
+            </>,
+            "Carbon-12 — an isotope with mass number 12",
+            "Still 6 (mass number ≠ atomic number)",
+          ],
+          [
+            <>
+              <sub>8</sub>C
+              <span className="ml-2 align-middle font-body text-[0.65rem] font-semibold uppercase tracking-wide text-incorrect-700">
+                bottom-left
+              </span>
+            </>,
+            <>
+              Impossible: written in the bottom-left (atomic number) position, this claims carbon
+              has atomic number 8 — but atomic number 8 is oxygen's identity, not carbon's. Carbon
+              is always <sub>6</sub>C.
+            </>,
+            <span className="italic">N/A — this notation could never be correct for carbon</span>,
+          ],
+        ]}
+        footnote={
+          <>
+            Disclaimer: some rows above (like <Chem>C2</Chem>) describe real but unstable/rare
+            species included only to contrast subscript vs. coefficient — not something you'll
+            encounter often.
+          </>
+        }
+      />
 
       {/* 0.0.2 */}
       <h2 id="0-0-2-formulas" className="mt-10 scroll-mt-24 font-heading text-xl font-bold text-ink-900 sm:text-2xl">
@@ -426,10 +400,7 @@ export default function Chapter0_0() {
         </li>
       </ul>
 
-      <div className="paper-shadow my-6 rounded-sm border border-paper-line bg-paper-50 p-5">
-        <p className="font-body text-xs font-semibold uppercase tracking-wide text-teal-700">
-          Worked example — methane combustion
-        </p>
+      <WorkedExample title="Worked example — methane combustion">
         <p className="mt-2 text-sm text-ink-900">
           <Chem>CH4 + 2O2 -&gt; CO2 + 2H2O</Chem>
         </p>
@@ -446,12 +417,9 @@ export default function Chapter0_0() {
           </li>
           <li>Check: both sides now have 1 C, 4 H, 4 O. Balanced.</li>
         </ol>
-      </div>
+      </WorkedExample>
 
-      <div className="paper-shadow my-6 rounded-sm border border-paper-line bg-paper-50 p-5">
-        <p className="font-body text-xs font-semibold uppercase tracking-wide text-teal-700">
-          Worked example — photosynthesis
-        </p>
+      <WorkedExample title="Worked example — photosynthesis">
         <p className="mt-2 text-sm text-ink-900">
           <Chem>6CO2 + 6H2O -&gt; C6H12O6 + 6O2</Chem> <span className="font-body text-xs text-sub-500">(+ light energy)</span>
         </p>
@@ -470,7 +438,7 @@ export default function Chapter0_0() {
           here as a product. Light energy drives the reaction but isn't a mass-bearing reactant,
           so it's noted separately.
         </p>
-      </div>
+      </WorkedExample>
 
       <p className="font-body text-sm leading-relaxed text-ink-700 sm:text-base">
         Balancing order that works for both examples above: elements appearing in only one
