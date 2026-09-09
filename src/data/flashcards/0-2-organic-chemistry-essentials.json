@@ -1,0 +1,80 @@
+{
+  "chapterId": "0-2-organic-chemistry-essentials",
+  "cards": [
+    {
+      "id": "0-2-fc-1",
+      "front": "What does carbon's tetravalence mean?",
+      "back": "Carbon has 4 valence electrons and can form up to 4 covalent bonds at once — the same rule used to count implied hydrogens at a skeletal-structure vertex."
+    },
+    {
+      "id": "0-2-fc-2",
+      "front": "What is catenation, and why is it more important than tetravalence for explaining why organic chemistry is its own field?",
+      "back": "Catenation is carbon's strong tendency to bond repeatedly to other carbon atoms, forming extended chains and rings. Other elements also form multiple bonds (tetravalence isn't unique), but few bond to themselves at the scale carbon does — that self-bonding tendency is what produces the huge structural variety of organic molecules."
+    },
+    {
+      "id": "0-2-fc-3",
+      "front": "Name the three basic shapes a hydrocarbon backbone can take.",
+      "back": "Straight (unbranched) chain, branched chain, and ring."
+    },
+    {
+      "id": "0-2-fc-4",
+      "front": "Why can a single bond's substituents rotate freely, but a double bond's substituents can't?",
+      "back": "A single bond is one shared electron pair along one axis, allowing free rotation around it. A double bond (two shared pairs) locks both carbons and their attached groups into one flat, rigid plane — no rotation."
+    },
+    {
+      "id": "0-2-fc-5",
+      "front": "{{C4H10}} describes both n-butane and isobutane. What kind of isomers are they, and what specifically differs between them?",
+      "back": "Structural isomers — same molecular formula, different connectivity. n-Butane is an unbranched four-carbon chain; isobutane branches at the second carbon."
+    },
+    {
+      "id": "0-2-fc-6",
+      "front": "What's the difference between a structural isomer and a geometric (cis/trans) isomer?",
+      "back": "A structural isomer differs in connectivity — which atoms are bonded to which. A geometric isomer keeps the same connectivity but differs in how substituents are arranged around a rigid double bond (same side = cis, opposite sides = trans)."
+    },
+    {
+      "id": "0-2-fc-7",
+      "front": "Two molecules have identical connectivity and formula, but are non-superimposable mirror images of each other. What kind of isomers are these, and where in this notebook was this first introduced?",
+      "back": "Enantiomers — first introduced in 0.0.4a via wedge/dash notation (e.g. L- vs D-amino acids, or glucose's alpha/beta ring forms)."
+    },
+    {
+      "id": "0-2-fc-8",
+      "front": "A functional group's carbonyl carbon has one hydrogen attached and sits at the end of a chain. Is this an aldehyde or a ketone?",
+      "back": "Aldehyde. A ketone instead has two carbon substituents on the carbonyl carbon, and always sits mid-chain."
+    },
+    {
+      "id": "0-2-fc-9",
+      "front": "What's the structural difference between a carboxyl group and separate hydroxyl and carbonyl groups?",
+      "back": "A carboxyl group ({{-COOH}}) is a carbonyl and a hydroxyl combined on the SAME carbon — not two separate groups elsewhere on the molecule. It ionizes to {{-COO-}} + {{H+}}, making it acidic."
+    },
+    {
+      "id": "0-2-fc-10",
+      "front": "Name the seven core biological functional groups from this chapter.",
+      "back": "Methyl ({{-CH3}}), hydroxyl ({{-OH}}), carbonyl (aldehyde/ketone, {{C=O}}), carboxyl ({{-COOH}}), amino ({{-NH2}}), phosphate ({{-PO4}}), and sulfhydryl ({{-SH}})."
+    },
+    {
+      "id": "0-2-fc-11",
+      "front": "Which functional group is nonpolar, and which two are described as acidic?",
+      "back": "Methyl ({{-CH3}}) is nonpolar. Carboxyl ({{-COOH}}) and phosphate ({{-PO4}}) are both acidic — they readily ionize to release {{H+}}."
+    },
+    {
+      "id": "0-2-fc-12",
+      "front": "Two sulfhydryl groups on a folded protein link together. What is this bond called, and why does it matter for protein structure?",
+      "back": "A disulfide bond ({{-S-S-}}). It acts as a covalent 'staple' that helps hold a protein's folded 3D shape in place."
+    },
+    {
+      "id": "0-2-fc-13",
+      "front": "What is dehydration synthesis, in general terms?",
+      "back": "A reaction that joins two monomers into a larger molecule by releasing one {{H2O}} molecule — one monomer contributes an {{-OH}}, the other an {{-H}}."
+    },
+    {
+      "id": "0-2-fc-14",
+      "front": "Name the three bonds formed by dehydration synthesis covered in this chapter, and which two functional groups combine to form each.",
+      "back": "Amide/peptide bond: amino + carboxyl. Ester bond: carboxyl + hydroxyl. Glycosidic bond: hydroxyl + hydroxyl."
+    },
+    {
+      "id": "0-2-fc-15",
+      "front": "What is hydrolysis, relative to dehydration synthesis?",
+      "back": "The reverse reaction: hydrolysis adds an {{H2O}} molecule back across a bond to split a polymer into its monomers, while dehydration synthesis removes {{H2O}} to join monomers together."
+    }
+  ]
+}

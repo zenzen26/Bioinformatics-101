@@ -1,0 +1,93 @@
+{
+  "chapterId": "0-2-organic-chemistry-essentials",
+  "questions": [
+    {
+      "id": "0-2-q1",
+      "question": "Silicon, like carbon, has 4 valence electrons and can form 4 covalent bonds. Yet silicon-based backbone chemistry barely exists in biology, while carbon-based chemistry dominates every biomolecule. What single property best explains this gap?",
+      "options": [
+        "Silicon is too rare in the Earth's crust to be used by living things",
+        "Catenation — carbon bonds strongly and repeatedly to itself, forming stable chains and rings; silicon does not do this nearly as well",
+        "Silicon cannot form covalent bonds, only ionic ones",
+        "Tetravalence — silicon only forms 2 bonds, not 4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Both elements are tetravalent, so bond count isn't the distinguishing factor. Carbon's defining advantage is catenation: it forms strong, stable chains and rings with itself far more readily than silicon does, which is why organic chemistry is built around carbon."
+    },
+    {
+      "id": "0-2-q2",
+      "question": "Pentane and 2-methylbutane are both {{C5H12}}. Pentane is a straight five-carbon chain; 2-methylbutane branches at the second carbon. What kind of isomers are these?",
+      "options": [
+        "Geometric (cis/trans) isomers",
+        "Enantiomers",
+        "Structural isomers",
+        "They aren't isomers, since they have different names"
+      ],
+      "correctIndex": 2,
+      "explanation": "Same molecular formula, different connectivity (straight chain vs. a branch point) — this is the definition of structural isomers, the same relationship as n-butane/isobutane covered in the chapter, just with a different pair of molecules."
+    },
+    {
+      "id": "0-2-q3",
+      "question": "A molecule has a {{C=C}} double bond with one substituent group on each carbon. Rotating one of the single bonds elsewhere in the molecule does NOT create a new isomer, but changing which side of the {{C=C}} each substituent sits on DOES create a distinct isomer (cis vs. trans). Why does the double bond behave differently from a single bond here?",
+      "options": [
+        "Double bonds are shorter, so distance changes the molecule",
+        "Double bonds are rigid and planar, locking substituent positions in place, while single bonds rotate freely and so don't fix any particular arrangement",
+        "Only single bonds can involve carbon atoms",
+        "There's no real difference — both would produce new isomers"
+      ],
+      "correctIndex": 1,
+      "explanation": "A single bond allows free rotation, so no single arrangement around it is 'fixed' — rotating it doesn't create a new structure. A double bond is rigid and planar, so the two possible substituent arrangements (same side vs. opposite sides) are genuinely different, fixed structures: cis and trans isomers."
+    },
+    {
+      "id": "0-2-q4",
+      "question": "A carbonyl carbon in a molecule is bonded to two other carbon atoms (no hydrogen on the carbonyl carbon itself), and sits in the middle of the carbon chain, not at an end. What is this functional group?",
+      "options": ["Aldehyde", "Ketone", "Carboxyl", "Hydroxyl"],
+      "correctIndex": 1,
+      "explanation": "A carbonyl ({{C=O}}) with two carbon substituents attached, positioned mid-chain, is a ketone. An aldehyde instead has one hydrogen on the carbonyl carbon and sits at a chain end."
+    },
+    {
+      "id": "0-2-q5",
+      "question": "Which of the following correctly describes a carboxyl group?",
+      "options": [
+        "A hydroxyl and an amino group on the same carbon",
+        "A carbonyl and a hydroxyl group on the same carbon, which ionizes to release {{H+}}",
+        "Two separate carbonyl groups on adjacent carbons",
+        "A nitrogen bonded to two hydrogens"
+      ],
+      "correctIndex": 1,
+      "explanation": "A carboxyl group ({{-COOH}}) is a carbonyl ({{C=O}}) and a hydroxyl ({{-OH}}) sharing the same carbon. It ionizes to {{-COO-}} + {{H+}}, which is why it's classified as acidic."
+    },
+    {
+      "id": "0-2-q6",
+      "question": "Which functional group listed in this chapter is described as nonpolar, acting as a hydrophobic 'tag' wherever it's attached to a molecule?",
+      "options": ["Hydroxyl", "Amino", "Methyl", "Phosphate"],
+      "correctIndex": 2,
+      "explanation": "Methyl ({{-CH3}}) is the nonpolar group among the seven — it carries no significant charge imbalance, unlike hydroxyl, amino, and phosphate, which are all polar."
+    },
+    {
+      "id": "0-2-q7",
+      "question": "Two cysteine amino acids in a protein each contribute a sulfhydryl group, which link together into a single bond that helps hold the protein's folded shape. What is this bond called?",
+      "options": ["A peptide bond", "A glycosidic bond", "A disulfide bond", "An ester bond"],
+      "correctIndex": 2,
+      "explanation": "Two sulfhydryl groups ({{-SH}}) linking together form a disulfide bond ({{-S-S-}}), which acts as a covalent staple stabilizing a protein's 3D folded structure."
+    },
+    {
+      "id": "0-2-q8",
+      "question": "A hydroxyl group on one sugar molecule reacts with a hydroxyl group on another sugar molecule, releasing {{H2O}} and joining the two together. What is the resulting bond called?",
+      "options": ["Ester bond", "Amide (peptide) bond", "Glycosidic bond", "Disulfide bond"],
+      "correctIndex": 2,
+      "explanation": "A bond formed between two hydroxyl groups via dehydration synthesis is a glycosidic bond — the linkage that joins sugar monomers into carbohydrate polymers like starch and cellulose."
+    },
+    {
+      "id": "0-2-q9",
+      "question": "During digestion, a polymer is broken down into its individual monomers by a reaction that adds an {{H2O}} molecule back across each bond. What is this reaction called, relative to the dehydration synthesis that originally built the polymer?",
+      "options": [
+        "Hydrolysis — the reverse of dehydration synthesis",
+        "Catenation — the same process as dehydration synthesis",
+        "Isomerization — converts the polymer into a structural isomer",
+        "Tetravalence — unrelated to dehydration synthesis"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hydrolysis is the reverse of dehydration synthesis: it adds {{H2O}} back across a bond to split a polymer into its constituent monomers, which is exactly what happens during digestion."
+    }
+  ]
+}

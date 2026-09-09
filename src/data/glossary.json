@@ -298,5 +298,115 @@
     "id": "buffer",
     "term": "Buffer",
     "shortDefinition": "A substance or system that resists changes in pH by absorbing or releasing hydrogen ions, such as the bicarbonate buffer system that stabilizes blood pH."
+  },
+  {
+    "id": "tetravalence",
+    "term": "Tetravalence",
+    "shortDefinition": "Carbon's ability to form up to four covalent bonds at once, due to having four valence electrons — the basis for the vast structural variety of organic molecules."
+  },
+  {
+    "id": "catenation",
+    "term": "Catenation",
+    "shortDefinition": "An atom's ability to bond to other atoms of the same element, forming chains, branches, and rings. Carbon does this extensively, which is why organic chemistry is its own field."
+  },
+  {
+    "id": "hydrocarbon",
+    "term": "Hydrocarbon",
+    "shortDefinition": "A molecule made of only carbon and hydrogen atoms, forming the backbone that functional groups attach to."
+  },
+  {
+    "id": "carbon-backbone",
+    "term": "Carbon backbone (skeleton)",
+    "shortDefinition": "The chain or ring of carbon atoms that forms a molecule's structural framework, onto which functional groups attach."
+  },
+  {
+    "id": "functional-group",
+    "term": "Functional group",
+    "shortDefinition": "A specific, recurring cluster of atoms attached to a carbon backbone that behaves consistently wherever it appears, largely determining a molecule's chemical properties — e.g. hydroxyl (–OH) or carboxyl (–COOH)."
+  },
+  {
+    "id": "isomer",
+    "term": "Isomer",
+    "shortDefinition": "One of two or more molecules that share the same molecular formula but differ in structure, and can therefore behave very differently."
+  },
+  {
+    "id": "structural-isomer",
+    "term": "Structural isomer",
+    "shortDefinition": "Isomers that differ in atom connectivity — which atoms are bonded to which — such as n-butane vs. isobutane, both C4H10."
+  },
+  {
+    "id": "geometric-isomer",
+    "term": "Geometric isomer (cis/trans)",
+    "shortDefinition": "Isomers with identical connectivity that differ in how substituents are arranged around a rigid double bond: cis (same side) vs. trans (opposite sides)."
+  },
+  {
+    "id": "hydroxyl-group",
+    "term": "Hydroxyl group",
+    "shortDefinition": "A functional group, –OH, consisting of an oxygen and hydrogen bonded to carbon. Polar; defines alcohols and appears throughout sugars."
+  },
+  {
+    "id": "carbonyl-group",
+    "term": "Carbonyl group",
+    "shortDefinition": "A functional group with a carbon double-bonded to oxygen, C=O. An aldehyde has this carbon at a chain end with one attached hydrogen; a ketone has it mid-chain with two carbon substituents."
+  },
+  {
+    "id": "aldehyde",
+    "term": "Aldehyde",
+    "shortDefinition": "A carbonyl group (C=O) located at the end of a carbon chain, with one hydrogen attached to the carbonyl carbon: –CHO."
+  },
+  {
+    "id": "ketone",
+    "term": "Ketone",
+    "shortDefinition": "A carbonyl group (C=O) located mid-chain, with two carbon substituents attached to the carbonyl carbon rather than a hydrogen."
+  },
+  {
+    "id": "carboxyl-group",
+    "term": "Carboxyl group",
+    "shortDefinition": "A functional group, –COOH, combining a carbonyl and a hydroxyl on the same carbon. Ionizes to –COO− + H+, the acidic group in amino acids and fatty acids."
+  },
+  {
+    "id": "amino-group",
+    "term": "Amino group",
+    "shortDefinition": "A functional group, –NH2, consisting of nitrogen bonded to two hydrogens and a carbon. Basic; accepts H+ to become –NH3+, the basic group in amino acids."
+  },
+  {
+    "id": "phosphate-group",
+    "term": "Phosphate group",
+    "shortDefinition": "A functional group, –PO4, with phosphorus double-bonded to one oxygen and single-bonded to three others. Acidic and ionizes readily; forms the backbone linkage in DNA/RNA and the energy-carrying bonds in ATP."
+  },
+  {
+    "id": "sulfhydryl-group",
+    "term": "Sulfhydryl group",
+    "shortDefinition": "A functional group, –SH, sulfur's analog of the hydroxyl group. Two sulfhydryls can link into a disulfide bond (–S–S–), which stabilizes protein structure."
+  },
+  {
+    "id": "methyl-group",
+    "term": "Methyl group",
+    "shortDefinition": "A functional group, –CH3, one carbon bonded to three hydrogens and one other atom. Nonpolar; acts as a hydrophobic 'tag' wherever it's attached."
+  },
+  {
+    "id": "ester-bond",
+    "term": "Ester bond",
+    "shortDefinition": "A bond formed by dehydration synthesis between a carboxyl group and a hydroxyl group, releasing H2O. Links fatty acids to glycerol in triglycerides."
+  },
+  {
+    "id": "amide-bond",
+    "term": "Amide bond (peptide bond)",
+    "shortDefinition": "A bond formed by dehydration synthesis between a carboxyl group and an amino group, releasing H2O. Called a peptide bond specifically when it links amino acids into a protein chain."
+  },
+  {
+    "id": "glycosidic-bond",
+    "term": "Glycosidic bond",
+    "shortDefinition": "A bond formed by dehydration synthesis between two hydroxyl groups, releasing H2O. Links sugar monomers together into carbohydrate polymers like starch and cellulose."
+  },
+  {
+    "id": "dehydration-synthesis",
+    "term": "Dehydration synthesis",
+    "shortDefinition": "A reaction that joins two monomers into a larger molecule by removing an H2O molecule — one monomer contributes an –OH, the other an –H. The general pattern behind peptide, ester, and glycosidic bonds."
+  },
+  {
+    "id": "hydrolysis",
+    "term": "Hydrolysis",
+    "shortDefinition": "A reaction that breaks a bond between two monomers by adding an H2O molecule back across it — the reverse of dehydration synthesis. The mechanism behind digesting polymers like starch and protein."
   }
 ]
